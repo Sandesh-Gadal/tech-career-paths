@@ -105,13 +105,5 @@ Every path file contains: a role summary, what it builds on, job titles, related
 
 ---
 
-## 🤖 Using this with Claude Code
-| Command | What it does |
-|---|---|
-| `/add-path <name>` | Adds a new career path following the template and lists it here |
-| `/study-plan <path> [hours per week]` | Generates a week-by-week study plan into `plans/` |
-
----
-
 ## 📄 License
 This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You can share and adapt it for any purpose, as long as you give credit and link back to this repository.
