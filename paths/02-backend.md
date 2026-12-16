@@ -1,51 +1,70 @@
 # Backend Developer
 
-**What the role does:** Builds the server-side logic, APIs and data layers that power applications.
+> Builds the server-side logic, APIs and data layers that power applications.
 
-**Builds on:** Foundations
+| | |
+|---|---|
+| **Builds on** | Foundations |
+| **Common job titles** | Backend Developer, Software Engineer, API Developer, Server Engineer |
+| **Related paths** | [Full-Stack](03-fullstack.md), [API and Integration](25-api-integration.md), [Distributed Systems](37-distributed-systems.md) |
 
-## Core concepts
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **A backend language** | Node.js/TypeScript, Python, Go, Java/Kotlin or C#: syntax, packages, project structure, async basics |
+| **HTTP** | Methods (GET, POST, PUT, PATCH, DELETE), status codes, headers, request body, query params, cookies |
+| **A web framework** | Express/Fastify, FastAPI/Django, Gin, Spring Boot or ASP.NET: routing, handlers, middleware, request validation |
+| **REST APIs** | Resource naming, CRUD endpoints, JSON responses, error responses, pagination basics |
+| **SQL databases** | Tables, data types, CRUD queries, joins, primary/foreign keys, one-to-many and many-to-many |
+| **Connecting to a database** | Drivers, connection strings, ORMs (Prisma, SQLAlchemy, Hibernate), migrations |
+| **Auth basics** | Password hashing (bcrypt/argon2), sessions vs tokens, login/logout flow |
+| **Config** | Environment variables, `.env` files, keeping secrets out of Git |
+| **API testing** | Postman/curl, writing basic endpoint tests |
 
-### Server programming
-- **A backend language in depth**: Node.js/TypeScript, Python, Go, Java/Kotlin, C# or Rust
-- **HTTP in depth**: methods, status codes, headers, caching headers, cookies, keep-alive
-- **Web frameworks**: routing, middleware, request lifecycle, dependency injection
-- **Async and concurrency**: thread pools, async I/O, goroutines, back-pressure
+**Build:** A REST API for a blog or task manager with users, auth, a Postgres database and tests.
 
-### APIs
-- **REST design**: resources, versioning, pagination, idempotency, error formats
-- **GraphQL**: schemas, resolvers, N+1 problem, DataLoader
-- **gRPC and Protocol Buffers**: service contracts, streaming
-- **Real-time**: WebSockets, Server-Sent Events, long polling
-- **API documentation**: OpenAPI/Swagger, contract-first design
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **Database design** | Normalisation (1NF-3NF), indexes and when they help, composite indexes, constraints, `EXPLAIN` plans |
+| **Transactions** | ACID, isolation levels, row locks, optimistic locking with versions, avoiding N+1 queries |
+| **API design** | Versioning, cursor pagination, filtering/sorting, idempotency keys, consistent error format, OpenAPI docs |
+| **Authentication** | JWT (access + refresh tokens), OAuth 2.0 flows, OpenID Connect, social login, MFA |
+| **Authorization** | RBAC, ownership checks, middleware guards, least privilege |
+| **Caching** | Redis, cache-aside, TTLs, invalidation strategies, HTTP caching (ETag, Cache-Control) |
+| **Background jobs** | Queues (BullMQ, Celery, Sidekiq), workers, retries, scheduled jobs (cron) |
+| **Other APIs** | GraphQL (schemas, resolvers, DataLoader), WebSockets, Server-Sent Events |
+| **Security** | OWASP Top 10, SQL injection, rate limiting, input validation, CORS, secure headers |
+| **Testing** | Integration tests with a real database (Testcontainers), fixtures, mocking external services |
+| **Deployment** | Docker, environment config, health checks, logging, a CI pipeline |
 
-### Data
-- **Relational databases**: schema design, normalization, joins, indexes, query plans
-- **Transactions**: ACID, isolation levels, locking, optimistic concurrency
-- **ORMs and query builders**: when to use them and when to write raw SQL
-- **NoSQL**: document, key-value, wide-column and graph stores, and when to choose each
-- **Migrations**: versioned schema changes, zero-downtime migrations
-- **Caching**: Redis, cache-aside, write-through, invalidation, TTLs
+**Build:** A multi-user SaaS backend with roles, background jobs, caching, OpenAPI docs and a Docker deployment.
 
-### Security
-- **Authentication**: sessions, JWTs, OAuth 2.0, OpenID Connect, passkeys
-- **Authorization**: RBAC, ABAC, least privilege
-- **OWASP Top 10**: injection, broken access control, SSRF and their defences
-- **Secrets management**: environment variables, vaults, rotation
-- **Rate limiting and input validation**
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **Scaling** | Stateless services, horizontal scaling, load balancing, read replicas, connection pooling, partitioning, sharding |
+| **Messaging** | Kafka/RabbitMQ/SQS, pub/sub, at-least-once vs exactly-once, ordering, dead-letter queues, outbox pattern |
+| **Architecture** | Modular monolith vs microservices, service boundaries, event-driven design, CQRS, sagas, API gateways |
+| **Reliability** | Timeouts, retries with backoff and jitter, circuit breakers, bulkheads, graceful shutdown, idempotent consumers |
+| **Observability** | Structured logging, metrics (RED), distributed tracing (OpenTelemetry), SLOs |
+| **Data at scale** | NoSQL modelling (DynamoDB, MongoDB, Cassandra), zero-downtime migrations, search (Elasticsearch) |
+| **Performance** | Profiling, query tuning, connection and thread tuning, load testing (k6) |
+| **gRPC** | Protocol Buffers, streaming, service contracts, backward compatibility |
+| **Security depth** | Secrets management (Vault), mTLS, SSRF, audit logs, multi-tenancy isolation |
 
-### Scaling and reliability
-- **Message queues and events**: RabbitMQ, Kafka, SQS, pub/sub, at-least-once delivery
-- **Background jobs**: workers, retries, dead-letter queues, scheduling
-- **Scaling**: horizontal vs vertical, load balancing, statelessness, read replicas, sharding
-- **Architecture styles**: monolith, modular monolith, microservices, serverless
-- **Observability**: structured logging, metrics, tracing
-- **Testing**: unit, integration with real databases, contract tests, load tests
+**Build:** An event-driven system of 2-3 services with a queue, tracing across services and a load test proving it handles 10x traffic.
 
-## Key tools
-Express/Fastify/NestJS, Django/FastAPI, Spring Boot, Go net/http or Gin, PostgreSQL, MySQL, MongoDB, Redis, Kafka/RabbitMQ, Docker, Postman, OpenAPI
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Languages/frameworks | Node.js (NestJS, Fastify), Python (FastAPI, Django), Go, Java (Spring Boot), C# (ASP.NET Core) |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis, DynamoDB |
+| Messaging | Kafka, RabbitMQ, SQS, BullMQ, Celery |
+| API | OpenAPI/Swagger, Postman, GraphQL, gRPC |
+| Ops | Docker, OpenTelemetry, Grafana, k6 |
 
-## You've mastered it when
-- You can design a secure, documented API and its database schema from requirements
-- You can find and fix a slow query using its execution plan
-- You can explain how your service behaves under failure and under 10x load
+## ✅ You've mastered it when
+- [ ] You can design a secure, documented API and its schema from requirements
+- [ ] You can find and fix a slow query using its execution plan
+- [ ] You can explain how your service behaves when a dependency fails and under 10x load

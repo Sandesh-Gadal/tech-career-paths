@@ -1,34 +1,57 @@
 # Software Architect
 
-**What the role does:** Shapes the high-level structure of systems and guides teams to make sound technical decisions.
+> Shapes the high-level structure of systems and guides teams to sound technical decisions.
 
-**Builds on:** Several years as a backend, full-stack or cloud engineer
+| | |
+|---|---|
+| **Builds on** | Several years as a backend, full-stack or cloud engineer |
+| **Common job titles** | Software Architect, Solutions Architect, Principal/Staff Engineer |
+| **Related paths** | [Distributed Systems](37-distributed-systems.md), [Cloud](07-cloud.md), [Tech Lead](35-engineering-leadership.md) |
 
-## Core concepts
-### System design
-- **Quality attributes**: scalability, availability, latency, maintainability, security, cost
-- **Architecture styles**: layered, hexagonal (ports and adapters), clean, microservices, event-driven, serverless, CQRS, event sourcing
-- **Domain-driven design**: bounded contexts, aggregates, ubiquitous language, context maps
-- **Distributed systems**: CAP and PACELC, consistency models, consensus, sagas, idempotency, the outbox pattern
-- **Data architecture**: polyglot persistence, data ownership, data mesh
-- **Integration**: synchronous vs asynchronous communication, API contracts
-- **Caching, CDNs and load balancing at scale**
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **Design principles** | SOLID, coupling and cohesion, separation of concerns, abstraction |
+| **Design patterns** | GoF patterns, repository, unit of work, dependency injection |
+| **System design basics** | Clients, servers, load balancers, caches, databases, queues, CDNs |
+| **Diagramming** | C4 model (context, container, component), sequence diagrams |
+| **Non-functional requirements** | Scalability, availability, latency, security, maintainability |
 
-### Decision-making
-- **Trade-off analysis**: ATAM, fitness functions
-- **Architecture Decision Records (ADRs)**
-- **Diagramming**: the C4 model, sequence diagrams
-- **Evolutionary architecture**: strangler fig pattern, incremental migration
-- **Build vs buy**
-- **Technical debt management**
+**Build:** C4 diagrams and a design doc for an existing system you know.
 
-### Leadership
-- **Influencing without authority**: RFCs, design reviews
-- **Conway's Law and team topologies**
-- **Aligning architecture with business goals**
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **Architecture styles** | Layered, hexagonal, clean, modular monolith, microservices, event-driven, serverless |
+| **Domain-driven design** | Ubiquitous language, bounded contexts, aggregates, entities, value objects, domain events, context maps |
+| **Data architecture** | Choosing databases, database per service, caching strategies |
+| **Integration** | Sync vs async, REST vs gRPC vs events, API contracts |
+| **Decision records** | Architecture Decision Records (ADRs), RFCs |
+| **Trade-off analysis** | Cost, complexity, team skills, time to market |
+| **Scalability patterns** | Sharding, replication, CQRS, read models |
 
-## Key tools
-Diagramming tools (C4, Mermaid, Excalidraw), ADR templates, cloud platforms, reading lists: *Designing Data-Intensive Applications*, *Fundamentals of Software Architecture*
+**Build:** A system design for a large product (e.g. ride-sharing) with ADRs for each key choice.
 
-## You've mastered it when
-- You can design a system for millions of users, document why, and teams can build it without you
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **Distributed systems** | CAP/PACELC, consistency models, consensus, sagas, outbox, idempotency |
+| **Event sourcing** | Event stores, projections, snapshots, when not to use it |
+| **Evolutionary architecture** | Fitness functions, strangler fig migration, incremental modernisation |
+| **Socio-technical design** | Conway's Law, Team Topologies, aligning architecture with teams |
+| **Quality evaluation** | ATAM, architecture reviews, risk storming |
+| **Security architecture** | Zero trust, threat modelling at system level |
+| **Cost architecture** | Cloud cost modelling, build vs buy |
+| **Leadership** | Influencing without authority, guiding many teams, technical strategy |
+
+**Build:** Lead a real architecture migration (e.g. monolith decomposition) through to completion.
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Diagrams | Structurizr, Mermaid, Excalidraw, draw.io |
+| Docs | ADR templates, RFC processes |
+| Reading | *Designing Data-Intensive Applications*, *Fundamentals of Software Architecture*, *Domain-Driven Design*, *Building Microservices* |
+
+## ✅ You've mastered it when
+- [ ] You can design a system for millions of users, document why, and teams build it without you

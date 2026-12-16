@@ -1,32 +1,60 @@
 # Penetration Tester / Offensive Security Engineer
 
-**What the role does:** Ethically attacks systems, with permission, to find vulnerabilities before real attackers do.
+> Ethically attacks systems, with written permission, to find vulnerabilities before real attackers do.
 
-**Builds on:** Security Engineer, networking, Linux and scripting
+| | |
+|---|---|
+| **Builds on** | [Security Engineer](14-security-engineering.md) Beginner, networking, Linux, scripting |
+| **Common job titles** | Penetration Tester, Red Team Operator, Offensive Security Engineer, Bug Bounty Hunter |
+| **Related paths** | [Detection Engineer](42-detection-soc.md) |
 
-## Core concepts
-### Methodology
-- **Rules of engagement**: scope, authorisation, legal boundaries
-- **Kill chain and MITRE ATT&CK**: recon, initial access, privilege escalation, lateral movement, persistence
-- **Reporting**: severity, reproducible findings, remediation advice
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **Ethics and law** | Authorisation, scope, rules of engagement, responsible disclosure |
+| **Linux and Windows** | Command lines, file systems, services, users, PowerShell basics |
+| **Networking** | Subnets, ports, protocols (HTTP, SMB, SSH, FTP, DNS), Wireshark |
+| **Scripting** | Python and Bash for automating attacks and parsing output |
+| **Recon** | Nmap scanning, service enumeration, OSINT, subdomain discovery |
+| **Web basics** | Burp Suite proxy, SQL injection, XSS, directory brute forcing |
+| **Labs** | TryHackMe paths, Hack The Box starting point, OverTheWire |
 
-### Techniques
-- **Reconnaissance and OSINT**: enumeration, subdomain discovery, service scanning
-- **Web application testing**: auth bypass, injection, IDOR, SSRF, business logic flaws
-- **Network and Active Directory attacks**: Kerberos, credential attacks, pivoting
-- **Privilege escalation**: Linux and Windows
-- **Exploit development**: memory corruption, buffer overflows, assembly, debugging
-- **Cloud and container attacks**: misconfigured IAM, metadata services, container escapes
-- **Mobile and API testing**
-- **Social engineering awareness** (phishing simulations, within scope)
+**Build:** Complete 30+ beginner lab machines with written notes for each.
 
-### Practice
-- **CTFs and labs**: Hack The Box, TryHackMe, PortSwigger Academy
-- **Bug bounty programmes**: responsible disclosure
-- **Red teaming vs pentesting vs purple teaming**
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **Methodology** | PTES, OWASP Testing Guide, MITRE ATT&CK, kill chain |
+| **Web application testing** | Auth bypass, IDOR, SSRF, file upload, deserialisation, business logic flaws, API testing |
+| **Privilege escalation** | Linux (SUID, cron, kernel exploits, capabilities), Windows (services, tokens, misconfigurations) |
+| **Active Directory** | Enumeration (BloodHound), Kerberoasting, AS-REP roasting, pass-the-hash, lateral movement |
+| **Exploitation frameworks** | Metasploit, public exploits, adapting proof-of-concept code |
+| **Password attacks** | Hashcat, John, wordlists, spraying (within scope) |
+| **Reporting** | Severity ratings, reproducible steps, business impact, remediation advice |
 
-## Key tools
-Kali Linux, Nmap, Burp Suite, Metasploit, BloodHound, Impacket, Ghidra, GDB, Wireshark, Hashcat. Certifications: OSCP, PNPT, OSWE
+**Build:** Pass a practical certification exam like OSCP or PNPT, with a professional report.
 
-## You've mastered it when
-- You can compromise a lab network end to end and write a report a client can act on
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **Exploit development** | x86/x64 assembly, stack and heap overflows, ROP, bypassing ASLR/DEP, fuzzing |
+| **Reverse engineering** | Ghidra, IDA, debugging binaries, malware analysis basics |
+| **Red teaming** | C2 frameworks, OPSEC, adversary emulation, long-term campaigns, purple teaming with defenders |
+| **Cloud attacks** | IAM privilege escalation, metadata service abuse, Kubernetes and container escapes |
+| **Mobile and IoT testing** | APK/IPA analysis, Frida, firmware extraction |
+| **Advanced web** | Source code review for 0-days, chained exploits, prototype pollution, request smuggling |
+| **Tool development** | Writing custom tools and exploits |
+
+**Build:** A CVE, a high-severity bug bounty finding, or a full red-team engagement report.
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Platforms | Kali Linux, Parrot OS |
+| Recon/web | Nmap, Burp Suite, ffuf, Amass, sqlmap |
+| Exploitation | Metasploit, Impacket, BloodHound, CrackMapExec/NetExec |
+| Reverse engineering | Ghidra, IDA, GDB (pwndbg), Frida |
+| Certifications | eJPT, OSCP, PNPT, OSWE, CRTO |
+
+## ✅ You've mastered it when
+- [ ] You can compromise a lab network end to end and write a report a client can act on

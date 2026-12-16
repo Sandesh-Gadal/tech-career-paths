@@ -1,23 +1,55 @@
 # Enterprise Platform Developer (CRM, ERP, Low-Code)
 
-**What the role does:** Builds and customises business platforms like Salesforce, SAP, ServiceNow, Dynamics 365, and automates business processes.
+> Builds and customises business platforms like Salesforce, SAP, ServiceNow and Dynamics 365, and automates business processes.
 
-**Builds on:** Foundations
+| | |
+|---|---|
+| **Builds on** | Foundations |
+| **Common job titles** | Salesforce Developer, SAP ABAP Developer, ServiceNow Developer, Power Platform Developer, RPA Developer |
+| **Related paths** | [API and Integration](25-api-integration.md) |
 
-## Core concepts
-- **Platform data models**: objects, records, relationships
-- **Platform languages**: Apex (Salesforce), ABAP (SAP), JavaScript (ServiceNow), C# plugins (Dynamics)
-- **Declarative automation**: flows, workflows, business rules
-- **Low-code and no-code tools**: Power Apps, Power Automate, OutSystems, Mendix
-- **Robotic process automation (RPA)**: UiPath, Automation Anywhere
-- **Platform limits and governor rules**
-- **Integrations** with external systems
-- **Security and sharing models**: profiles, roles, permissions
-- **Release management**: sandboxes, deployments, change sets
-- **Business process understanding**: sales, finance, HR, supply chain
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **Pick a platform** | Salesforce, SAP, ServiceNow, Dynamics 365/Power Platform |
+| **Data model** | Objects/tables, fields, relationships, records |
+| **Declarative tools** | Flows, workflows, business rules, page layouts, forms |
+| **Security model** | Users, profiles, roles, permission sets |
+| **Business processes** | Sales pipeline, service desk, order to cash, procure to pay |
+| **Low-code apps** | Power Apps, AppSheet |
 
-## Key tools
-Salesforce, SAP, ServiceNow, Microsoft Dynamics 365, Power Platform, UiPath, OutSystems. Certifications per platform
+**Build:** A working app on your platform's free developer org (Trailhead, ServiceNow PDI) that automates a process.
 
-## You've mastered it when
-- You can automate a real business process end to end within the platform's limits
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **Platform code** | Apex + Lightning Web Components (Salesforce), ABAP + Fiori (SAP), JavaScript scripts (ServiceNow), C# plugins (Dynamics) |
+| **Platform limits** | Governor limits, bulkification, async processing |
+| **Integration** | Platform REST/SOAP APIs, middleware, external data |
+| **Testing** | Platform test frameworks and coverage requirements |
+| **Release management** | Sandboxes, change sets, deployment tools (SFDX, transports) |
+| **RPA** | UiPath/Power Automate Desktop bots for legacy UIs |
+
+**Build:** A custom app with code, integrations and tests deployed through sandboxes.
+
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **Architecture** | Multi-org strategy, large data volumes, performance |
+| **DevOps for platforms** | Source-driven development, CI/CD for Salesforce/SAP |
+| **Enterprise integration** | Event-driven integration, MuleSoft/SAP BTP |
+| **Security and compliance** | Field-level security, audit, data residency |
+| **Solution design** | Gathering requirements, translating business needs, governance |
+| **AI on platforms** | Agentforce, Copilot Studio, Now Assist |
+
+**Build:** Lead an end-to-end implementation, and earn an architect-level certification.
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Platforms | Salesforce, SAP S/4HANA, ServiceNow, Dynamics 365, Power Platform |
+| Low-code/RPA | OutSystems, Mendix, UiPath, Automation Anywhere |
+| Learning | Trailhead, SAP Learning, ServiceNow Developer Program |
+
+## ✅ You've mastered it when
+- [ ] You can automate a real business process end to end within the platform's limits

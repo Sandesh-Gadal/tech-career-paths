@@ -1,23 +1,52 @@
 # Developer Tools Engineer
 
-**What the role does:** Builds the tools other developers use: build systems, CLIs, IDE extensions, SDKs and CI infrastructure.
+> Builds the tools other developers use: build systems, CLIs, IDE extensions, SDKs and CI infrastructure.
 
-**Builds on:** Backend Developer or Systems Programmer
+| | |
+|---|---|
+| **Builds on** | [Backend](02-backend.md) Intermediate |
+| **Common job titles** | Developer Tools Engineer, Developer Productivity Engineer, Build Engineer, SDK Engineer |
+| **Related paths** | [Platform](08-platform.md), [Compilers](28-compilers.md) |
 
-## Core concepts
-- **Build systems**: dependency graphs, incremental and cached builds, Bazel, Nx, Turborepo
-- **Monorepo tooling** at scale
-- **CLI design**: argument parsing, helpful errors, composability
-- **IDE and editor extensions**: VS Code extension API, Language Server Protocol
-- **Static analysis**: ASTs, linters, codemods
-- **SDK design**: ergonomic APIs, versioning, multi-language generation
-- **Package managers and registries**
-- **CI infrastructure**: runners, caching, test selection
-- **Developer productivity measurement**
-- **AI-assisted developer tools**: code completion, agents, MCP servers
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **CLI design** | Argument parsing, subcommands, help text, exit codes, stdout vs stderr, config files |
+| **Scripting and automation** | Git hooks, Makefiles, task runners |
+| **Packaging** | Publishing to npm/PyPI/crates.io, semantic versioning |
+| **Developer empathy** | Watching how developers work and where they get stuck |
 
-## Key tools
-Bazel, Nx, VS Code API, LSP, tree-sitter, Babel/SWC, GitHub Actions, language toolchains
+**Build:** A published CLI tool with good help text, tests and releases.
 
-## You've mastered it when
-- Developers choose your tool because it makes their day faster
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **Build systems** | Dependency graphs, incremental builds, caching, Turborepo, Nx, Gradle |
+| **Static analysis** | ASTs, writing lint rules (ESLint, Ruff), codemods (jscodeshift) |
+| **Editor extensions** | VS Code extension API, Language Server Protocol |
+| **SDK design** | Ergonomic APIs, error messages, generated clients, versioning |
+| **CI tooling** | Reusable workflows, caching, test selection |
+
+**Build:** A VS Code extension or lint plugin with a custom rule and auto-fix.
+
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **Hermetic builds** | Bazel/Buck2, remote caching, remote execution |
+| **Monorepos at scale** | Code ownership, affected-target detection, large-scale refactors |
+| **Fast tooling** | Writing tools in Rust/Go (SWC, esbuild, Ruff style), parallelism |
+| **Productivity measurement** | Build times, CI wait times, DevEx surveys |
+| **AI developer tools** | Code completion, coding agents, MCP servers, evaluating AI tools |
+
+**Build:** A build or CI improvement that measurably cuts developer wait time across a team.
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Build | Bazel, Buck2, Nx, Turborepo, Gradle |
+| Analysis | tree-sitter, Babel, SWC, ESLint, Ruff |
+| Editors | VS Code API, LSP, JetBrains plugins |
+| CLI | Commander, Click/Typer, Cobra, clap |
+
+## ✅ You've mastered it when
+- [ ] Developers choose your tool because it makes their day faster

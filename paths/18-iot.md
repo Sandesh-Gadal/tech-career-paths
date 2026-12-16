@@ -1,23 +1,57 @@
 # IoT Engineer
 
-**What the role does:** Connects physical devices to the cloud and builds systems that collect, process and act on their data.
+> Connects physical devices to the cloud and builds systems that collect, process and act on their data.
 
-**Builds on:** Embedded Engineer and Backend Developer
+| | |
+|---|---|
+| **Builds on** | [Embedded](17-embedded.md) Beginner and [Backend](02-backend.md) Beginner |
+| **Common job titles** | IoT Engineer, IoT Solutions Developer, Connected Devices Engineer |
+| **Related paths** | [Network Engineer](41-network-engineering.md), [Data Engineering](09-data-engineering.md) |
 
-## Core concepts
-- **Device connectivity**: Wi-Fi, Bluetooth Low Energy, Zigbee, Thread/Matter, LoRaWAN, NB-IoT, cellular
-- **IoT protocols**: MQTT, CoAP, AMQP, publish/subscribe
-- **Device management**: provisioning, fleet management, OTA updates, device shadows/twins
-- **Edge computing**: processing data on gateways, intermittent connectivity
-- **Cloud IoT platforms**: ingestion, rules engines, AWS IoT, Azure IoT Hub
-- **Time-series data**: storage and analysis (InfluxDB, TimescaleDB)
-- **IoT security**: device identity, certificates, secure boot, encrypted transport
-- **Power and battery constraints**
-- **Industrial IoT**: Modbus, OPC UA, SCADA
-- **Dashboards and alerts** for sensor data
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **Devices** | ESP32, Raspberry Pi, sensors and actuators, reading sensor data |
+| **Connectivity** | Wi-Fi, Bluetooth Low Energy basics |
+| **MQTT** | Brokers, topics, publish/subscribe, QoS levels, retained messages |
+| **Dashboards** | Node-RED, Grafana, simple web dashboards |
+| **Time-series data** | Storing sensor readings, timestamps |
 
-## Key tools
-ESP32, Raspberry Pi, MQTT brokers (Mosquitto, EMQX), Node-RED, AWS IoT/Azure IoT, InfluxDB, Grafana
+**Build:** A home sensor network that publishes over MQTT to a dashboard with alerts.
 
-## You've mastered it when
-- You can build a fleet of devices that reports securely, updates over the air and survives bad networks
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **Cloud IoT platforms** | AWS IoT Core, Azure IoT Hub: device registry, rules, routing |
+| **Device management** | Provisioning, device shadows/twins, fleet grouping, OTA updates |
+| **Protocols** | CoAP, LwM2M, HTTP vs MQTT trade-offs, MQTT 5 features |
+| **Low-power networks** | LoRaWAN, Zigbee, Thread/Matter, NB-IoT, LTE-M |
+| **Edge computing** | Processing on gateways, store-and-forward, intermittent connectivity |
+| **Time-series databases** | InfluxDB, TimescaleDB, retention, downsampling |
+| **Security** | Device certificates, TLS on constrained devices, secure provisioning |
+
+**Build:** A fleet of devices provisioned with certificates, managed through a cloud platform with OTA updates.
+
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **Scale** | Millions of devices, broker clustering, back-pressure, message ordering |
+| **Industrial IoT** | Modbus, OPC UA, SCADA, PLC integration, digital twins |
+| **Edge AI** | Running ML models on devices (TinyML, TensorFlow Lite Micro) |
+| **Streaming analytics** | Real-time anomaly detection, Kafka/Flink on sensor streams |
+| **Security depth** | Secure boot, hardware roots of trust, threat modelling for devices |
+| **Reliability** | Offline operation, conflict resolution, battery life planning |
+| **Standards and compliance** | Matter certification, radio regulations, ETSI EN 303 645 |
+
+**Build:** An industrial monitoring system with edge anomaly detection and secure fleet management.
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Hardware | ESP32, Raspberry Pi, Arduino, LoRa modules |
+| Brokers | Mosquitto, EMQX, HiveMQ |
+| Cloud | AWS IoT, Azure IoT Hub, ThingsBoard |
+| Data | InfluxDB, TimescaleDB, Grafana, Node-RED |
+
+## ✅ You've mastered it when
+- [ ] You can build a device fleet that reports securely, updates over the air and survives bad networks

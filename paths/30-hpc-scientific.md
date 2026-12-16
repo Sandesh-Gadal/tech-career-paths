@@ -1,22 +1,54 @@
 # HPC / Scientific Computing Engineer
 
-**What the role does:** Writes high-performance software for simulations, research and large-scale numerical computing, including bioinformatics.
+> Writes high-performance software for simulations, research and large-scale numerical computing.
 
-**Builds on:** Systems Programmer and maths
+| | |
+|---|---|
+| **Builds on** | Foundations, maths (calculus, linear algebra) |
+| **Common job titles** | HPC Engineer, Research Software Engineer, Computational Scientist |
+| **Related paths** | [Bioinformatics](53-bioinformatics.md), [Graphics](29-graphics.md), [Performance](32-performance-engineering.md) |
 
-## Core concepts
-- **Numerical methods**: linear solvers, ODE/PDE solvers, floating-point accuracy
-- **Parallel programming**: MPI, OpenMP, threads
-- **GPU computing**: CUDA, HIP, OpenCL
-- **Performance**: vectorisation, cache optimisation, roofline model
-- **Cluster computing**: job schedulers (Slurm), distributed file systems
-- **Scientific Python**: NumPy, SciPy, Numba, Dask
-- **Languages**: C++, Fortran, Julia
-- **Reproducibility**: workflows, containers (Apptainer)
-- **Domain science**: physics simulations, bioinformatics pipelines, climate models
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **Scientific Python** | NumPy (vectorisation, broadcasting), SciPy, matplotlib, Jupyter |
+| **Numerical basics** | Floating-point precision, rounding error, numerical stability |
+| **Linux and clusters** | SSH, modules, job schedulers (Slurm: `sbatch`, `squeue`), file systems |
+| **Version control and reproducibility** | Git, environments (conda), documenting experiments |
 
-## Key tools
-MPI, OpenMP, CUDA, Slurm, NumPy/SciPy, Julia, Nextflow/Snakemake
+**Build:** A vectorised simulation (e.g. heat diffusion) run as a batch job on a cluster.
 
-## You've mastered it when
-- Your code scales efficiently across many cluster nodes and produces trustworthy results
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **Compiled languages** | C++, Fortran or Julia for performance |
+| **Numerical methods** | Linear solvers, ODE/PDE solvers, finite differences/elements, FFTs, Monte Carlo |
+| **Shared-memory parallelism** | OpenMP, threads, race conditions |
+| **Distributed-memory parallelism** | MPI: point-to-point, collectives, domain decomposition |
+| **Accelerating Python** | Numba, Cython, Dask |
+| **Profiling** | Timing, profilers, scaling studies (strong vs weak scaling) |
+
+**Build:** An MPI + OpenMP simulation with a scaling study across nodes.
+
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **GPU computing** | CUDA/HIP: kernels, memory hierarchy, coalescing, streams; OpenACC; Kokkos |
+| **Performance modelling** | Roofline model, cache blocking, vectorisation (SIMD), memory bandwidth |
+| **Parallel I/O** | HDF5, NetCDF, parallel file systems (Lustre) |
+| **Libraries** | BLAS, LAPACK, PETSc, cuBLAS |
+| **Workflows** | Nextflow, Snakemake, containers (Apptainer) |
+| **Verification** | Testing numerical code, reproducibility at scale |
+
+**Build:** A GPU-accelerated solver that scales across a multi-GPU cluster.
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Parallelism | MPI, OpenMP, CUDA, HIP, Kokkos |
+| Languages | C++, Fortran, Julia, Python |
+| Clusters | Slurm, Apptainer, Lustre |
+| Libraries | NumPy, SciPy, PETSc, HDF5 |
+
+## ✅ You've mastered it when
+- [ ] Your code scales efficiently across many nodes and produces trustworthy results

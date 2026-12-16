@@ -1,24 +1,58 @@
 # API and Integration Engineer
 
-**What the role does:** Designs APIs and connects systems, SaaS products and partners so data flows between them reliably.
+> Designs APIs and connects systems, SaaS products and partners so data flows between them reliably.
 
-**Builds on:** Backend Developer
+| | |
+|---|---|
+| **Builds on** | [Backend](02-backend.md) Beginner |
+| **Common job titles** | Integration Engineer, API Engineer, Integration Developer |
+| **Related paths** | [Enterprise Platforms](33-enterprise-platforms.md), [Solutions Architect](49-solutions-architect.md) |
 
-## Core concepts
-- **API design styles**: REST, GraphQL, gRPC, async APIs, and choosing between them
-- **API specifications**: OpenAPI, AsyncAPI, JSON Schema, contract-first design
-- **Versioning and deprecation**: backward compatibility, breaking changes
-- **API gateways**: routing, auth, rate limiting, quotas (Kong, Apigee, AWS API Gateway)
-- **Webhooks**: signing, retries, idempotency, ordering
-- **Integration patterns**: point-to-point, ESB, event-driven, enterprise integration patterns
-- **Data mapping and transformation**: formats (JSON, XML, CSV, EDI)
-- **Auth for integrations**: OAuth client credentials, API keys, mTLS
-- **Reliability**: retries, backoff, dead-letter queues, reconciliation
-- **iPaaS**: MuleSoft, Boomi, Zapier/n8n, Workato
-- **Developer portals and SDK generation**
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **REST and HTTP** | Methods, status codes, headers, JSON, pagination, query params |
+| **Calling APIs** | API keys, Postman, curl, reading API docs |
+| **Data formats** | JSON, XML, CSV, mapping fields between systems |
+| **Webhooks** | Receiving events, exposing endpoints, testing with ngrok |
+| **Automation tools** | Zapier, Make, n8n |
 
-## Key tools
-Postman, OpenAPI tooling, Kong/Apigee, Kafka, MuleSoft, n8n, ngrok, webhook testers
+**Build:** Sync data between two SaaS apps (e.g. form submissions into a CRM) with error notifications.
 
-## You've mastered it when
-- Partners can integrate with your API from its docs alone, and integrations self-heal after outages
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **API design** | Resource modelling, versioning, idempotency keys, error formats (RFC 9457), filtering |
+| **Specifications** | OpenAPI, JSON Schema, AsyncAPI, contract-first design, SDK generation |
+| **OAuth for integrations** | Authorization code, client credentials, refresh tokens, scopes |
+| **Webhook reliability** | Signature verification, retries, deduplication, ordering, replay |
+| **Rate limits** | Respecting limits, backoff, quota management |
+| **Other styles** | GraphQL, gRPC, SOAP for legacy systems |
+| **Queues** | Decoupling integrations with queues, dead-letter queues |
+
+**Build:** A public API with OpenAPI docs, OAuth, webhooks with signatures and a generated SDK.
+
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **API gateways** | Kong, Apigee, AWS API Gateway: auth, throttling, transformation, analytics |
+| **Enterprise integration patterns** | Message router, translator, aggregator, ESB vs event mesh |
+| **iPaaS** | MuleSoft, Boomi, Workato |
+| **Event-driven integration** | Kafka, CDC, event schemas and registries |
+| **Data consistency** | Reconciliation jobs, sagas, eventual consistency across systems |
+| **API governance** | Style guides, linting (Spectral), breaking-change detection, deprecation policies |
+| **Developer experience** | Developer portals, sandboxes, API analytics |
+| **Industry standards** | EDI, HL7/FHIR (health), ISO 20022 (payments) |
+
+**Build:** An integration platform connecting several systems with monitoring, reconciliation and governance.
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Design/testing | Postman, Insomnia, Stoplight, Spectral, Pact |
+| Gateways | Kong, Apigee, AWS API Gateway, Tyk |
+| iPaaS | MuleSoft, Boomi, Workato, n8n, Zapier |
+| Messaging | Kafka, RabbitMQ |
+
+## ✅ You've mastered it when
+- [ ] Partners can integrate from your docs alone, and integrations recover by themselves after outages

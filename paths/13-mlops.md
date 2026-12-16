@@ -1,29 +1,56 @@
 # MLOps Engineer
 
-**What the role does:** Builds the infrastructure and processes for training, deploying and monitoring ML models at scale.
+> Builds the infrastructure and processes for training, deploying and monitoring ML models at scale.
 
-**Builds on:** DevOps Engineer and ML Engineer
+| | |
+|---|---|
+| **Builds on** | [DevOps](05-devops.md) and [ML Engineer](11-ml-engineering.md) Beginner |
+| **Common job titles** | MLOps Engineer, ML Platform Engineer, ML Infrastructure Engineer |
+| **Related paths** | [Data Engineering](09-data-engineering.md), [Platform](08-platform.md) |
 
-## Core concepts
-### ML lifecycle
-- **ML pipelines**: data ingestion, validation, training, evaluation, deployment as automated steps
-- **CI/CD/CT for ML**: continuous training, model validation gates
-- **Versioning**: data (DVC), code, models, model registries
-- **Feature stores**: online/offline consistency, training-serving skew
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **ML lifecycle** | Data, training, evaluation, deployment, monitoring, retraining |
+| **Packaging models** | Serialising models, Docker images, model APIs (FastAPI) |
+| **Experiment tracking** | MLflow runs, parameters, metrics, artifacts |
+| **Reproducibility** | Pinning dependencies, random seeds, versioning code |
+| **CI for ML code** | Linting, unit tests for data and model code |
 
-### Infrastructure
-- **GPU infrastructure**: scheduling, utilisation, cost
-- **Distributed compute**: Ray, Kubernetes for ML (Kubeflow)
-- **Model serving platforms**: KServe, Triton, vLLM, BentoML, autoscaling, canary models
-- **LLMOps**: serving large models, prompt and eval management
+**Build:** A model served in Docker with tracked experiments and a CI pipeline.
 
-### Monitoring and governance
-- **Model monitoring**: drift, performance, data quality
-- **Reproducibility and lineage**
-- **Model governance**: approvals, audit trails, model cards
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **Pipelines** | Automated training pipelines (Kubeflow, Airflow, ZenML, SageMaker Pipelines) |
+| **Versioning** | Data versioning (DVC, lakeFS), model registry, promotion stages |
+| **CI/CD/CT** | Continuous training, validation gates, automated deployment |
+| **Feature stores** | Feast, online/offline features, training-serving skew |
+| **Serving platforms** | KServe, BentoML, Triton, autoscaling, canary and shadow models |
+| **Monitoring** | Data drift, prediction drift, performance monitoring (Evidently, WhyLabs) |
 
-## Key tools
-MLflow, Kubeflow, DVC, Feast, Ray, KServe, Triton, vLLM, Airflow, Kubernetes, Evidently, SageMaker/Vertex AI
+**Build:** A pipeline that retrains on new data, validates against the current model and deploys if better.
 
-## You've mastered it when
-- Models retrain, validate and deploy automatically, and you know when one degrades
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **GPU infrastructure** | Scheduling, sharing (MIG), utilisation, spot GPUs, cost |
+| **Distributed compute** | Ray, distributed training on Kubernetes |
+| **LLMOps** | Serving LLMs (vLLM, TGI), prompt versioning, eval pipelines, guardrails |
+| **Platform design** | Self-service ML platform for data scientists |
+| **Governance** | Lineage, model cards, approvals, audit trails, regulation (EU AI Act) |
+| **Performance** | Batching, caching, model compression in serving |
+
+**Build:** A multi-tenant ML platform with GPU scheduling and self-service training and deployment.
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Tracking/registry | MLflow, Weights & Biases |
+| Pipelines | Kubeflow, Airflow, ZenML, Metaflow |
+| Serving | KServe, BentoML, Triton, vLLM, Ray Serve |
+| Data/features | DVC, lakeFS, Feast |
+| Monitoring | Evidently, WhyLabs, Arize |
+
+## ✅ You've mastered it when
+- [ ] Models retrain, validate and deploy automatically, and you know when one degrades

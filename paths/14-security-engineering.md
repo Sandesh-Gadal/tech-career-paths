@@ -1,42 +1,63 @@
 # Security Engineer (Application and Cloud Security)
 
-**What the role does:** Protects software and infrastructure by building secure systems and finding and fixing weaknesses.
+> Protects software and infrastructure by building secure systems and finding and fixing weaknesses.
 
-**Builds on:** Backend Developer, networking and Linux
+| | |
+|---|---|
+| **Builds on** | Foundations, [Backend](02-backend.md) Beginner, networking, Linux |
+| **Common job titles** | Security Engineer, AppSec Engineer, Cloud Security Engineer, DevSecOps Engineer |
+| **Related paths** | [Penetration Tester](15-offensive-security.md), [Detection Engineer](42-detection-soc.md) |
 
-## Core concepts
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **Security principles** | CIA triad, defence in depth, least privilege, attack surface, zero trust |
+| **Networking for security** | TCP/IP, ports, firewalls, TLS, VPNs, Wireshark basics |
+| **Linux and Windows basics** | Permissions, users, logs, services |
+| **Cryptography basics** | Hashing, salting, symmetric vs asymmetric encryption, digital signatures, certificates |
+| **Web vulnerabilities** | OWASP Top 10: injection, XSS, broken access control, misconfiguration |
+| **Authentication** | Password storage, MFA, sessions, common auth mistakes |
+| **Practice labs** | PortSwigger Web Security Academy, TryHackMe |
 
-### Security fundamentals
-- **CIA triad**: confidentiality, integrity, availability
-- **Threat modelling**: STRIDE, attack trees, trust boundaries
-- **Cryptography**: hashing, symmetric and asymmetric encryption, signatures, PKI, TLS, key management
-- **Identity**: authentication, MFA, OAuth/OIDC, SAML, zero trust
+**Build:** Find and fix the OWASP Top 10 in a deliberately vulnerable app (Juice Shop, DVWA) and write up each fix.
 
-### Application security
-- **OWASP Top 10 and API Security Top 10**: injection, XSS, broken auth and access control, SSRF, deserialization
-- **Secure code review**
-- **Testing**: SAST, DAST, SCA, fuzzing
-- **Secure SDLC**: security requirements, shift-left, security champions
-- **Supply-chain security**: dependency risk, SBOMs, signed builds (SLSA, Sigstore)
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **Threat modelling** | STRIDE, data flow diagrams, trust boundaries, attack trees |
+| **Secure code review** | Spotting injection, auth bugs, IDOR, unsafe deserialisation, SSRF in real code |
+| **Security testing** | SAST (Semgrep, CodeQL), DAST (ZAP, Burp), SCA (Snyk, Dependabot), secrets scanning |
+| **Identity** | OAuth 2.0, OIDC, SAML, JWT pitfalls, SSO |
+| **Cloud security** | IAM misconfigurations, public buckets, security groups, CSPM tools |
+| **Container security** | Image scanning, minimal images, running as non-root, Kubernetes RBAC |
+| **Vulnerability management** | CVEs, CVSS, prioritising by exploitability, patch SLAs |
+| **Secure SDLC** | Security requirements, shift-left, security champions |
 
-### Infrastructure and cloud security
-- **Network security**: firewalls, segmentation, VPNs, IDS/IPS
-- **Cloud security**: IAM misconfigurations, CSPM, container and Kubernetes security
-- **Secrets management**
-- **Hardening**: CIS benchmarks, patching
+**Build:** A CI pipeline with SAST, SCA, secrets and image scanning, plus a threat model for a real app.
 
-### Detection and response
-- **Logging and SIEM**: detection rules, correlation
-- **Incident response**: containment, forensics basics, lessons learned
-- **Vulnerability management**: CVEs, CVSS, prioritisation
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **Applied cryptography** | Key management (KMS, HSMs), envelope encryption, TLS internals, PKI, post-quantum migration |
+| **Supply-chain security** | SBOMs, SLSA, artifact signing (Sigstore), dependency confusion |
+| **Detection and response** | SIEM, detection rules, incident response, forensics basics |
+| **Cloud security architecture** | Landing-zone guardrails, policy as code, network segmentation, workload identity |
+| **Kubernetes security** | Pod security standards, network policies, admission control, runtime security (Falco) |
+| **AI security** | Prompt injection, model supply chain, data leakage |
+| **Governance, risk and compliance** | SOC 2, ISO 27001, PCI DSS, GDPR, HIPAA, risk registers |
+| **Security program building** | Bug bounties, metrics, security culture |
 
-### Governance
-- **Compliance frameworks**: SOC 2, ISO 27001, PCI DSS, GDPR, HIPAA
-- **Risk assessment**
+**Build:** A secure-by-default platform blueprint, or valid bug bounty findings on real programs.
 
-## Key tools
-Burp Suite, OWASP ZAP, Semgrep, CodeQL, Snyk/Dependabot, Trivy, Wireshark, Nmap, Vault, SIEMs (Splunk, Elastic), cloud security tools
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Testing | Burp Suite, OWASP ZAP, Semgrep, CodeQL, Snyk, Trivy |
+| Network | Wireshark, Nmap |
+| Cloud | Prowler, ScoutSuite, cloud-native security services |
+| Secrets/keys | Vault, KMS |
+| Certifications | Security+, CISSP, OSCP, cloud security certs |
 
-## You've mastered it when
-- You can threat-model a system and get its riskiest issues fixed
-- You can find real vulnerabilities in code review and explain the fix
+## ✅ You've mastered it when
+- [ ] You can threat-model a system and get its riskiest issues fixed
+- [ ] You can find real vulnerabilities in code review and explain the fix

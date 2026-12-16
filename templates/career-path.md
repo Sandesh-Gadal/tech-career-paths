@@ -1,19 +1,38 @@
 # <Career path name>
 
-**What the role does:** <one or two sentences>
+> <One or two sentences on what the role does.>
 
-**Builds on:** <other paths or foundations to learn first>
+| | |
+|---|---|
+| **Builds on** | <paths or foundations to learn first> |
+| **Common job titles** | <titles> |
+| **Related paths** | <links> |
 
-## Core concepts
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **<Topic>** | <concepts, comma-separated, specific> |
 
-### <Group 1>
-- **Concept**: what to understand about it
+**Build:** <one project that proves this level>
 
-### <Group 2>
-- **Concept**: what to understand about it
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **<Topic>** | <concepts> |
 
-## Key tools
-<comma-separated list, grouped by purpose>
+**Build:** <project>
 
-## You've mastered it when
-- <observable ability>
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **<Topic>** | <concepts> |
+
+**Build:** <project>
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| <category> | <tools> |
+
+## ✅ You've mastered it when
+- [ ] <observable ability>

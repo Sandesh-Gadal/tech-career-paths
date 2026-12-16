@@ -1,23 +1,54 @@
 # Accessibility Engineer
 
-**What the role does:** Makes software usable by everyone, including people with disabilities.
+> Makes software usable by everyone, including people with disabilities.
 
-**Builds on:** Frontend Developer or Mobile Developer
+| | |
+|---|---|
+| **Builds on** | [Frontend](01-frontend.md) or [Mobile](04-mobile.md) Beginner |
+| **Common job titles** | Accessibility Engineer, Accessibility Specialist, A11y Consultant |
+| **Related paths** | [QA](21-qa-automation.md) |
 
-## Core concepts
-- **Disabilities and assistive technology**: screen readers, switch access, magnification, voice control
-- **WCAG 2.2**: perceivable, operable, understandable, robust; levels A/AA/AAA
-- **Semantic HTML first**, then ARIA roles, states and properties
-- **Keyboard accessibility**: focus order, focus traps, skip links
-- **Colour and contrast**, motion and reduced-motion
-- **Accessible forms and error messages**
-- **Accessible complex components**: modals, menus, tabs, comboboxes (ARIA Authoring Practices)
-- **Mobile accessibility**
-- **Testing**: automated (axe), manual screen-reader testing, user testing
-- **Laws and standards**: ADA, Section 508, European Accessibility Act
+## 🟢 Beginner
+| Topic | What to master |
+|---|---|
+| **Disabilities and assistive tech** | Visual, motor, hearing and cognitive disabilities; screen readers, magnifiers, switch and voice control |
+| **Semantic HTML** | Headings, landmarks, lists, buttons vs links, labels, alt text |
+| **Keyboard access** | Tab order, visible focus, no keyboard traps |
+| **Colour and contrast** | WCAG contrast ratios, not relying on colour alone |
+| **Automated checks** | axe DevTools, Lighthouse accessibility audit |
 
-## Key tools
-axe, Lighthouse, NVDA, JAWS, VoiceOver, TalkBack, Accessibility Insights
+**Build:** Audit and fix a website so it passes axe and works with keyboard only.
 
-## You've mastered it when
-- You can audit an app, fix its issues and verify them with real assistive technology
+## 🟡 Intermediate
+| Topic | What to master |
+|---|---|
+| **WCAG 2.2** | All A and AA success criteria, conformance, POUR principles |
+| **ARIA** | Roles, states, properties, live regions, the first rule of ARIA (don't use it if HTML works) |
+| **Complex widgets** | Modals, menus, tabs, comboboxes, carousels per ARIA Authoring Practices |
+| **Screen-reader testing** | NVDA, JAWS, VoiceOver, TalkBack |
+| **Forms** | Labels, error handling, instructions |
+| **Media** | Captions, transcripts, audio description |
+| **Mobile accessibility** | Touch targets, gestures, dynamic type |
+
+**Build:** An accessible component library tested with three screen readers.
+
+## 🔴 Advanced
+| Topic | What to master |
+|---|---|
+| **Programme building** | Accessibility in design, development and QA processes, training teams |
+| **Testing at scale** | Automated a11y tests in CI, manual test plans, user testing with disabled people |
+| **Laws and standards** | ADA, Section 508, EN 301 549, European Accessibility Act, VPATs |
+| **Cognitive accessibility** | Plain language, consistent navigation |
+| **Non-web platforms** | Desktop, PDFs, games, XR |
+
+**Build:** A VPAT and remediation roadmap for a real product, with CI checks preventing regressions.
+
+## 🧰 Key tools
+| Category | Tools |
+|---|---|
+| Automated | axe, Lighthouse, WAVE, Pa11y, Accessibility Insights |
+| Screen readers | NVDA, JAWS, VoiceOver, TalkBack |
+| Certifications | IAAP CPACC, WAS |
+
+## ✅ You've mastered it when
+- [ ] You can audit an app, fix its issues, and verify them with real assistive technology
