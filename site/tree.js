@@ -16,7 +16,7 @@ function rng(seed) { // mulberry32: same layout on every visit
 function layout(nodes, edges) {
   const rand = rng(42);
   const groups = [...new Set(nodes.map((n) => n.group).filter((g) => g !== "foundations"))];
-  const R = 500, centers = {};
+  const R = 520, centers = {};
   groups.forEach((g, i) => { const a = (i / groups.length) * Math.PI * 2 - Math.PI / 2; centers[g] = { x: Math.cos(a) * R, y: Math.sin(a) * R }; });
   const byId = new Map();
   nodes.forEach((n) => {
@@ -31,12 +31,12 @@ function layout(nodes, edges) {
       const a = nodes[i], b = nodes[j];
       let dx = b.x - a.x, dy = b.y - a.y; let d2 = dx * dx + dy * dy || 0.01;
       if (d2 > 250000) continue;
-      const f = 3800 / d2, d = Math.sqrt(d2);
+      const f = 4200 / d2, d = Math.sqrt(d2);
       dx = (dx / d) * f; dy = (dy / d) * f;
       a.vx -= dx; a.vy -= dy; b.vx += dx; b.vy += dy;
     }
     for (const l of links) {
-      const fromRoot = l.s.fixed, len = fromRoot ? 320 : 105, k = fromRoot ? 0.004 : 0.03;
+      const fromRoot = l.s.fixed, len = fromRoot ? 330 : 110, k = fromRoot ? 0.004 : 0.03;
       const dx = l.t.x - l.s.x, dy = l.t.y - l.s.y, d = Math.hypot(dx, dy) || 1;
       const f = (d - len) * k; const fx = (dx / d) * f, fy = (dy / d) * f;
       l.s.vx += fx; l.s.vy += fy; l.t.vx -= fx; l.t.vy -= fy;
@@ -56,57 +56,57 @@ function layout(nodes, edges) {
 export function renderTree(container, { nodes, edges, pctOf, describe }) {
   const { links, byId } = layout(nodes.map((n) => ({ ...n })), edges);
   const all = [...byId.values()];
-  const pad = 80;
+  const pad = 70;
   const minX = Math.min(...all.map((n) => n.x)) - pad, maxX = Math.max(...all.map((n) => n.x)) + pad;
   const minY = Math.min(...all.map((n) => n.y)) - pad, maxY = Math.max(...all.map((n) => n.y)) + pad;
 
   const svg = el("svg", { role: "img", "aria-label": "Skill tree of career paths" });
   const defs = el("defs");
   const marker = el("marker", { id: "arrow", viewBox: "0 0 10 10", refX: "9", refY: "5", markerWidth: "6", markerHeight: "6", orient: "auto-start-reverse" });
-  marker.appendChild(el("path", { d: "M0 0 L10 5 L0 10 z", fill: "currentColor" }));
+  marker.appendChild(el("path", { d: "M0 0 L10 5 L0 10 z", style: "fill:var(--border-strong)" }));
   defs.appendChild(marker); svg.appendChild(defs);
   const vp = el("g"); svg.appendChild(vp);
   const gEdges = el("g"), gNodes = el("g"); vp.append(gEdges, gNodes);
 
   const edgeEls = links.map((l) => {
-    const r = l.t.fixed ? 26 : 20;
+    const r = l.t.fixed ? 18 : 13;
     const dx = l.t.x - l.s.x, dy = l.t.y - l.s.y, d = Math.hypot(dx, dy) || 1;
-    const sx = l.s.x + (dx / d) * (l.s.fixed ? 26 : 20), sy = l.s.y + (dy / d) * (l.s.fixed ? 26 : 20);
+    const sx = l.s.x + (dx / d) * (l.s.fixed ? 18 : 13), sy = l.s.y + (dy / d) * (l.s.fixed ? 18 : 13);
     const tx = l.t.x - (dx / d) * (r + 3), ty = l.t.y - (dy / d) * (r + 3);
     const mx = (sx + tx) / 2 - dy * 0.08, my = (sy + ty) / 2 + dx * 0.08;
-    const p = el("path", { d: `M${sx},${sy} Q${mx},${my} ${tx},${ty}`, class: "edge", "marker-end": "url(#arrow)", style: "color:var(--faint)" });
-    if (l.s.fixed) p.setAttribute("stroke-dasharray", "3 5");
+    const p = el("path", { d: `M${sx},${sy} Q${mx},${my} ${tx},${ty}`, class: l.s.fixed ? "edge root" : "edge", "marker-end": "url(#arrow)" });
     p._l = l; gEdges.appendChild(p); return p;
   });
 
   const nodeEls = all.map((n) => {
-    const r = n.fixed ? 26 : 18, pct = pctOf(n.id);
+    const r = n.fixed ? 18 : 13, pct = pctOf(n.id);
     const g = el("g", { class: "node", transform: `translate(${n.x},${n.y})`, tabindex: "0", role: "button", "aria-label": `${n.name}, ${pct}% complete` });
-    const circ = 2 * Math.PI * (r + 4);
-    g.appendChild(el("circle", { r: r + 4, fill: "none", stroke: "var(--surface-2)", "stroke-width": "3" }));
-    if (pct) g.appendChild(el("circle", { r: r + 4, fill: "none", stroke: "var(--done)", "stroke-width": "3", "stroke-linecap": "round",
+    const circ = 2 * Math.PI * (r + 3.5);
+    if (pct) g.appendChild(el("circle", { r: r + 3.5, fill: "none", style: "stroke:var(--text)", "stroke-width": "2", "stroke-linecap": "round",
       "stroke-dasharray": `${(circ * pct) / 100} ${circ}`, transform: "rotate(-90)" }));
     g.appendChild(el("circle", { r, fill: n.color, class: "base" }));
-    const num = el("text", { "text-anchor": "middle", dy: "4", style: "fill:#fff;stroke:none;font-size:11px" });
-    num.textContent = n.fixed ? "START" : n.num; g.appendChild(num);
-    const label = el("text", { "text-anchor": "middle", y: r + 17, class: "lbl" });
-    label.textContent = n.name.length > 24 ? n.name.slice(0, 23) + "…" : n.name; g.appendChild(label);
+    const num = el("text", { "text-anchor": "middle", dy: "3.2", class: "num" });
+    num.textContent = n.num; g.appendChild(num);
+    const label = el("text", { "text-anchor": "middle", y: r + 13 });
+    label.textContent = n.name.length > 26 ? n.name.slice(0, 25) + "…" : n.name; g.appendChild(label);
     const title = el("title"); title.textContent = n.name; g.appendChild(title);
     g._n = n; gNodes.appendChild(g); return g;
   });
 
   const tools = document.createElement("div");
   tools.className = "tree-controls";
-  tools.innerHTML = `<button class="icon-btn" type="button" data-z="in" aria-label="Zoom in">＋</button><button class="icon-btn" type="button" data-z="out" aria-label="Zoom out">－</button><button class="icon-btn" type="button" data-z="reset" aria-label="Reset view">⟲</button>`;
+  const svgIcon = (d) => `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  tools.innerHTML = `<button class="icon-btn" type="button" data-z="in" aria-label="Zoom in" title="Zoom in">${svgIcon('<path d="M12 5v14M5 12h14"/>')}</button><button class="icon-btn" type="button" data-z="out" aria-label="Zoom out" title="Zoom out">${svgIcon('<path d="M5 12h14"/>')}</button><button class="icon-btn" type="button" data-z="reset" aria-label="Fit to screen" title="Fit to screen">${svgIcon('<path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/>')}</button>`;
   const panel = document.createElement("div");
-  panel.className = "card tree-panel"; panel.hidden = true;
+  panel.className = "tree-panel"; panel.hidden = true;
   container.append(svg, tools, panel);
 
   /* view transform */
   let view = { x: 0, y: 0, k: 1 };
-  function fit() {
+  function fit(readable = false) {
     const w = container.clientWidth, h = container.clientHeight;
-    const k = Math.min(w / (maxX - minX), h / (maxY - minY));
+    let k = Math.min(w / (maxX - minX), h / (maxY - minY));
+    if (readable) k = Math.max(k, Math.min(1, w / 900));
     view = { k, x: w / 2 - ((minX + maxX) / 2) * k, y: h / 2 - ((minY + maxY) / 2) * k };
     apply();
   }
@@ -115,11 +115,11 @@ export function renderTree(container, { nodes, edges, pctOf, describe }) {
     const k = Math.max(0.2, Math.min(4, view.k * f)); f = k / view.k;
     view.x = cx - (cx - view.x) * f; view.y = cy - (cy - view.y) * f; view.k = k; apply();
   }
-  fit(); new ResizeObserver(fit).observe(container);
+  fit(true); new ResizeObserver(() => fit(true)).observe(container);
   tools.addEventListener("click", (e) => {
     const z = e.target.closest("[data-z]")?.dataset.z; if (!z) return;
     const w = container.clientWidth / 2, h = container.clientHeight / 2;
-    if (z === "in") zoomAt(1.3, w, h); else if (z === "out") zoomAt(1 / 1.3, w, h); else fit();
+    if (z === "in") zoomAt(1.3, w, h); else if (z === "out") zoomAt(1 / 1.3, w, h); else fit(false);
   });
   svg.addEventListener("wheel", (e) => { e.preventDefault(); const b = svg.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - b.left, e.clientY - b.top); }, { passive: false });
 
@@ -155,7 +155,7 @@ export function renderTree(container, { nodes, edges, pctOf, describe }) {
   function select(id) {
     selected = id; highlight(id);
     if (!id) { panel.hidden = true; return; }
-    panel.innerHTML = `<button class="icon-btn" type="button" data-close style="float:right;width:30px;height:30px" aria-label="Close">✕</button>` + describe(id);
+    panel.innerHTML = `<button class="icon-btn close" type="button" data-close aria-label="Close details"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>` + describe(id);
     panel.hidden = false;
   }
   panel.addEventListener("click", (e) => { if (e.target.closest("[data-close]")) select(null); });

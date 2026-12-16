@@ -63,8 +63,9 @@ const QUESTIONS = [
   ] },
 ];
 
-export function renderQuiz(root, { meta, groups, colorOf, esc }) {
+export function renderQuiz(root, { meta, groups, esc }) {
   const paths = groups.flatMap((g) => g.paths);
+  const LETTERS = "ABCDEFGHI";
   let answers = [], step = -1;
   const saved = JSON.parse(localStorage.getItem("tcp:quiz") || "null");
   if (saved && saved.answers?.length === QUESTIONS.length) { answers = saved.answers; step = QUESTIONS.length; }
@@ -82,57 +83,59 @@ export function renderQuiz(root, { meta, groups, colorOf, esc }) {
     });
     return [...s.values()].sort((a, b) => b.score - a.score || a.p.num.localeCompare(b.p.num));
   }
+  const progress = (n) => `<div class="quiz-bar bar accent" role="progressbar" aria-valuemin="0" aria-valuemax="${QUESTIONS.length}" aria-valuenow="${n}"><span style="width:${(n / QUESTIONS.length) * 100}%"></span></div>`;
 
   function draw() {
     if (step === -1) {
-      root.innerHTML = `<div class="card quiz-card">
-        <span class="pill">8 quick questions · about 1 minute</span>
-        <h1 style="margin-top:12px">✨ Find your path in tech</h1>
-        <p class="muted">Answer honestly. There are no wrong answers. You'll get your top matches out of 90 career paths, with the reasons why.</p>
-        <button class="btn primary" type="button" data-start>Start the quiz →</button></div>`;
+      root.innerHTML = `
+        <header class="page-head"><h1>Find your path</h1>
+        <p>Eight short questions about what you enjoy and what you want from your career. You'll get your best-matching paths out of ${paths.length}, with the reasons for each.</p></header>
+        <button class="btn primary" type="button" data-start>Start</button>`;
       return;
     }
     if (step >= QUESTIONS.length) return results();
     const Q = QUESTIONS[step];
-    root.innerHTML = `<div class="card quiz-card">
-      <div class="quiz-progress" aria-hidden="true">${QUESTIONS.map((_, i) => `<span class="${i <= step ? "on" : ""}"></span>`).join("")}</div>
-      <p class="muted" style="margin:0 0 4px;font-size:.88rem">Question ${step + 1} of ${QUESTIONS.length}</p>
-      <h1>${esc(Q.q)}</h1>
-      <div class="options">${Q.options.map(([emo, text], i) => `<button class="option" type="button" data-answer="${i}"><span class="emo" aria-hidden="true">${emo}</span>${esc(text)}</button>`).join("")}</div>
-      ${step > 0 ? `<button class="btn small" type="button" data-back style="margin-top:16px">← Back</button>` : ""}
-    </div>`;
-    root.querySelector(".option")?.focus();
+    root.innerHTML = `
+      <div class="quiz-top"><span>Question ${step + 1} of ${QUESTIONS.length}</span><span>Press a letter to answer</span></div>
+      ${progress(step)}
+      <h2>${esc(Q.q)}</h2>
+      <div class="options">${Q.options.map(([, text], i) => `<button class="option" type="button" data-answer="${i}"><kbd>${LETTERS[i]}</kbd>${esc(text)}</button>`).join("")}</div>
+      <div class="quiz-foot">${step > 0 ? `<button class="btn sm ghost" type="button" data-back>Back</button>` : "<span></span>"}<button class="btn sm ghost" type="button" data-restart>Start over</button></div>`;
   }
 
   function results() {
     localStorage.setItem("tcp:quiz", JSON.stringify({ answers }));
     const ranked = score();
-    const labels = ["Best match", "Great fit", "Strong fit"];
     const top = ranked.slice(0, 3), more = ranked.slice(3, 9);
-    const starts = new Set(top.map(({ p }) => (["design-and-creative", "marketing-content-and-community", "product-project-and-business"].includes(p.group) ? "00-digital-foundations" : "00-foundations")));
-    root.innerHTML = `<div class="card quiz-card">
-      <span class="pill">Your results</span>
-      <h1 style="margin-top:12px">Your top career paths</h1>
-      <p class="muted" style="margin:0">Based on your answers. Open one to see exactly what to learn at each level.</p>
-      ${top.map(({ p, why }, i) => `<div class="card result" style="border-left:4px solid ${colorOf(p.group)}">
-        <span class="rank">${i + 1}</span>
-        <div><h3>${esc(p.name)}</h3><p>${esc(p.focus)}</p><p style="font-size:.82rem">Because you chose: ${[...new Set(why)].slice(0, 3).map((x) => `“${esc(x)}”`).join(", ")}</p></div>
-        <span class="match-badge">${labels[i]}</span>
-        <a class="btn primary small" href="#/path/${p.slug}" style="grid-column:1/-1;justify-self:start">Start this path →</a>
-      </div>`).join("")}
-      <h2 class="section-title" style="margin-top:28px">Also worth exploring</h2>
-      <div style="display:flex;flex-wrap:wrap;gap:8px">${more.map(({ p }) => `<a class="chip" href="#/path/${p.slug}">${esc(p.name)}</a>`).join("")}</div>
-      <p class="muted" style="margin-top:22px">New to all of this? Begin with ${[...starts].map((s) => `<a href="#/path/${s}">${esc(meta.get(s).name)}</a>`).join(" and ")}.</p>
-      <div class="actions-row"><button class="btn" type="button" data-retake>↺ Retake the quiz</button><a class="btn" href="#/tree">See them on the skill tree</a></div>
-    </div>`;
+    const starts = [...new Set(top.map(({ p }) => (["design-and-creative", "marketing-content-and-community", "product-project-and-business"].includes(p.group) ? "00-digital-foundations" : "00-foundations")))];
+    root.innerHTML = `
+      ${progress(QUESTIONS.length)}
+      <header class="page-head" style="margin-bottom:0"><h1>Your best matches</h1>
+      <p>Based on your answers. Open a path to see exactly what to learn at each level.</p></header>
+      <ol class="results">${top.map(({ p, why }, i) => `<li class="result">
+        <span class="rank">${String(i + 1).padStart(2, "0")}</span>
+        <div><h3>${esc(p.name)}</h3><p>${esc(p.focus)}</p><p class="why">Because you chose ${[...new Set(why)].slice(0, 3).map((x) => `“${esc(x)}”`).join(", ")}</p></div>
+        <a class="btn sm" href="#/path/${p.slug}">Open</a>
+      </li>`).join("")}</ol>
+      <h2 class="subhead">Also worth exploring</h2>
+      <div class="more">${more.map(({ p }) => `<a href="#/path/${p.slug}">${esc(p.name)}</a>`).join("")}</div>
+      <p class="muted" style="margin-top:32px;font-size:14px">New to tech? Start with ${starts.map((s) => `<a class="link" href="#/path/${s}">${esc(meta.get(s).name)}</a>`).join(" and ")}.</p>
+      <div class="data-actions" style="margin-top:20px"><button class="btn sm" type="button" data-restart>Retake quiz</button><a class="btn sm ghost" href="#/tree">View skill tree</a></div>`;
   }
 
+  const answer = (i) => { answers[step] = i; step++; draw(); };
   root.addEventListener("click", (e) => {
-    if (e.target.closest("[data-start]")) { step = 0; answers = []; draw(); }
+    if (e.target.closest("[data-start]") || e.target.closest("[data-restart]")) { localStorage.removeItem("tcp:quiz"); answers = []; step = 0; draw(); return; }
     const a = e.target.closest("[data-answer]");
-    if (a) { answers[step] = +a.dataset.answer; step++; draw(); }
+    if (a) answer(+a.dataset.answer);
     if (e.target.closest("[data-back]")) { step--; draw(); }
-    if (e.target.closest("[data-retake]")) { localStorage.removeItem("tcp:quiz"); answers = []; step = 0; draw(); }
   });
+  const onKey = (e) => {
+    if (!document.body.contains(root)) return document.removeEventListener("keydown", onKey);
+    if (step < 0 || step >= QUESTIONS.length || e.metaKey || e.ctrlKey || e.altKey) return;
+    const i = LETTERS.indexOf(e.key.toUpperCase());
+    if (i >= 0 && i < QUESTIONS[step].options.length) answer(i);
+  };
+  document.addEventListener("keydown", onKey);
   draw();
 }
