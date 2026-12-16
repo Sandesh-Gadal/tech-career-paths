@@ -43,6 +43,13 @@
 
 **Build:** A full rebrand or campaign, from strategy to rollout across channels.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Simple graphics, variations, background removal |
+| **Growing in value** | Brand strategy, concept, taste and art direction |
+| **How to stay ahead** | Position yourself as a creative director of AI tools, not a pixel pusher |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

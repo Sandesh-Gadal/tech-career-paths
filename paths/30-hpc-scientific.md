@@ -42,6 +42,13 @@
 
 **Build:** A GPU-accelerated solver that scales across a multi-GPU cluster.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Numerical code drafts, plotting |
+| **Growing in value** | Parallel performance, numerical correctness, domain science |
+| **How to stay ahead** | AI-for-science (surrogate models) is a growing area to add |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

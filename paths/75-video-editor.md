@@ -42,6 +42,13 @@
 
 **Build:** A documentary, ad campaign or high-retention channel portfolio.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Rough cuts, captions, silence removal, clipping |
+| **Growing in value** | Story, pacing, taste, retention strategy |
+| **How to stay ahead** | Use AI for the grunt work; sell your storytelling |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

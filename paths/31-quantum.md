@@ -42,6 +42,13 @@
 
 **Build:** Contribute to an open-source quantum SDK, or publish a reproducible algorithm study.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Circuit code and simulation scripts |
+| **Growing in value** | Algorithm design, error correction, hardware understanding |
+| **How to stay ahead** | Strong maths remains the moat; AI helps with code, not physics |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

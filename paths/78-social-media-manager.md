@@ -45,6 +45,13 @@
 
 **Build:** A campaign that drives measurable sales or leads, not just likes.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Captions, scheduling, graphics, analytics summaries |
+| **Growing in value** | Brand voice, community, creative strategy |
+| **How to stay ahead** | AI content is everywhere: authentic, human content stands out |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -44,6 +44,13 @@
 
 **Build:** A CI performance regression gate, and a capacity model that predicts real behaviour.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Load-test scripts, profile summaries |
+| **Growing in value** | Finding real bottlenecks, capacity reasoning |
+| **How to stay ahead** | AI inference cost is the new big performance problem to master |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -43,6 +43,13 @@
 
 **Build:** A learning-to-rank pipeline with click data and a reranker, proven by an online test.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Basic search setups, embeddings |
+| **Growing in value** | Relevance evaluation, ranking, retrieval for AI |
+| **How to stay ahead** | Retrieval quality is the backbone of RAG: a hot skill |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

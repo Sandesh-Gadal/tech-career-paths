@@ -42,6 +42,13 @@
 
 **Build:** A commercial-quality plugin or a real-time noise-suppression system.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Standard effects code, basic processing |
+| **Growing in value** | Sound design judgment, real-time DSP, ML audio |
+| **How to stay ahead** | Neural audio and voice AI are fast-growing |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

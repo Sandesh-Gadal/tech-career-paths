@@ -48,6 +48,13 @@
 
 **Build:** A real-time CDC pipeline from Postgres through Kafka into an Iceberg lakehouse with lineage and quality checks.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | SQL and dbt model drafts, pipeline boilerplate, data docs |
+| **Growing in value** | Data modelling, quality, governance and cost at scale |
+| **How to stay ahead** | Use AI to write transforms; you own contracts, lineage and correctness |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -39,6 +39,13 @@
 
 **Build:** An AI product strategy with measurable adoption and safety outcomes.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Spec drafts |
+| **Growing in value** | Defining quality with evals, AI strategy |
+| **How to stay ahead** | This role is growing as every product adds AI |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

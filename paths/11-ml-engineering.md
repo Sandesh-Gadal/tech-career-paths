@@ -48,6 +48,13 @@
 
 **Build:** A production model with monitoring, automated retraining and an optimised low-latency serving path.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Baseline models, training scripts, hyperparameter search |
+| **Growing in value** | Problem framing, data quality, evaluation and production reliability |
+| **How to stay ahead** | Know when a foundation model beats a custom one, and prove it with evals |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

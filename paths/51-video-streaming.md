@@ -41,6 +41,13 @@
 
 **Build:** A scalable multi-party video conferencing service with an SFU.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Encoding configs, captions |
+| **Growing in value** | Real-time systems, quality at scale |
+| **How to stay ahead** | AI video features (dubbing, captions, generation) add new pipeline work |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

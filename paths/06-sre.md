@@ -48,6 +48,13 @@
 
 **Build:** A multi-region service that survives a zone failure in a chaos experiment without breaking its SLO.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Alert triage, log summarisation, first-pass incident timelines |
+| **Growing in value** | SLO design, deep debugging, judgment during incidents |
+| **How to stay ahead** | Build AI-assisted runbooks while keeping humans in command of incidents |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -39,6 +39,13 @@
 
 **Build:** An enterprise security architecture and roadmap adopted by leadership.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Reference architecture drafts |
+| **Growing in value** | Judgment, strategy, AI system security |
+| **How to stay ahead** | Securing AI systems is the newest architecture problem |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

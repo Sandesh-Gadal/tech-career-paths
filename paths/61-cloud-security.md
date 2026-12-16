@@ -43,6 +43,13 @@
 
 **Build:** A multi-account security architecture with guardrails, detection and tested IR playbooks.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Misconfiguration detection and fixes |
+| **Growing in value** | Architecture, attack-path reasoning, IR |
+| **How to stay ahead** | Learn to secure AI workloads and agent identities in cloud |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

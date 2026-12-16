@@ -43,6 +43,13 @@
 
 **Build:** A detection-as-code pipeline with measured ATT&CK coverage and automated response.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Alert triage, enrichment, report drafting |
+| **Growing in value** | Detection engineering, threat hunting, judgment |
+| **How to stay ahead** | Build AI-assisted SOC workflows and detection-as-code |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

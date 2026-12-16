@@ -45,6 +45,13 @@
 
 **Build:** A sharded, Raft-replicated database with a TLA+ spec and fault-injection tests.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Boilerplate RPC and config code |
+| **Growing in value** | Correctness reasoning, failure analysis, formal methods |
+| **How to stay ahead** | Formal verification and simulation testing become more valuable as AI writes code |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

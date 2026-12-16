@@ -41,6 +41,13 @@
 
 **Build:** A DevRel programme with measurable impact on adoption.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Drafting posts, sample code, video edits |
+| **Growing in value** | Authentic voice, community trust, deep product knowledge |
+| **How to stay ahead** | Show real building; audiences trust humans who ship |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

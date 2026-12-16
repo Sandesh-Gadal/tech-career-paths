@@ -44,6 +44,13 @@
 
 **Build:** An operator-based platform API (e.g. `kind: Database`) that provisions real cloud resources safely.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Template and scaffolding code, docs for golden paths |
+| **Growing in value** | Developer experience design, platform APIs, adoption |
+| **How to stay ahead** | Add AI agents and MCP servers to your platform as first-class tools |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

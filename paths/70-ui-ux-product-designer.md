@@ -46,6 +46,13 @@
 
 **Build:** Lead the design of a product feature that measurably improves a key metric.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Mockups, layouts, design variations |
+| **Growing in value** | Problem framing, taste, AI product UX |
+| **How to stay ahead** | Design for AI products: trust, uncertainty, agents |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -41,6 +41,13 @@
 
 **Build:** A branded motion system (logo, transitions, templates) used across a company's videos.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Simple animations, AI video clips |
+| **Growing in value** | Storytelling, timing, brand motion systems |
+| **How to stay ahead** | Combine AI-generated footage with strong motion craft |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -43,6 +43,13 @@
 
 **Build:** A multi-tenant ML platform with GPU scheduling and self-service training and deployment.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Pipeline templates, serving configs, monitoring setup |
+| **Growing in value** | GPU efficiency, LLM serving, governance and reliability |
+| **How to stay ahead** | Specialise in LLMOps: serving, evals and cost at scale |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -45,6 +45,13 @@
 
 **Build:** A toy OS kernel that boots, or a key-value store with a WAL and an LSM tree.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Boilerplate and simple data structures |
+| **Growing in value** | Performance reasoning, memory safety, concurrency correctness |
+| **How to stay ahead** | Deep understanding of how machines work becomes rarer and more valuable |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

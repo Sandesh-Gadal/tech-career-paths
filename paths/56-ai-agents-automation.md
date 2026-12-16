@@ -44,6 +44,13 @@
 
 **Build:** A production agent platform running many tasks unattended, with permissions, audit logs and measured business impact.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Simple workflow code |
+| **Growing in value** | Reliability, safety, long-running agent architecture |
+| **How to stay ahead** | This role is being created by AI: go deep on agent evals and safety |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

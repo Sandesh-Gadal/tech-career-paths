@@ -42,6 +42,13 @@
 
 **Build:** A company-wide metrics layer with governance that teams actually use.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | dbt model and documentation drafts |
+| **Growing in value** | Metric definitions, semantic layers, trust |
+| **How to stay ahead** | Semantic layers are what AI analysts query: own them |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

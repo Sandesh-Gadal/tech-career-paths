@@ -42,6 +42,13 @@
 
 **Build:** Grow a team or organisation that delivers well without you being the bottleneck.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Status reports, meeting notes, planning drafts |
+| **Growing in value** | Coaching, judgment, team health, strategy |
+| **How to stay ahead** | Help your team adopt AI tools well; that is now part of the job |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

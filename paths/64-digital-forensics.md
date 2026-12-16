@@ -42,6 +42,13 @@
 
 **Build:** Lead an end-to-end enterprise incident response exercise with legal and executive reporting.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Log parsing, timeline building |
+| **Growing in value** | Investigation judgment, legal rigour |
+| **How to stay ahead** | AI-assisted forensics speeds triage; testimony stays human |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -49,6 +49,13 @@
 
 **Build:** A multiplayer game with netcode that feels good at 150ms latency, shipped on Steam or a store.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Prototype code, placeholder art, simple scripts |
+| **Growing in value** | Game feel, design judgment, optimisation, multiplayer systems |
+| **How to stay ahead** | Use AI for prototyping and content; own the craft of fun and performance |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

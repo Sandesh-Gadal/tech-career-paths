@@ -49,6 +49,13 @@
 
 **Build:** A documented multi-account, multi-region reference architecture with cost estimates. Aim for a professional-level certification.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Generating IaC, architecture drafts, cost reports |
+| **Growing in value** | Trade-off decisions, governance, security and FinOps strategy |
+| **How to stay ahead** | Learn to validate AI architectures against Well-Architected principles |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

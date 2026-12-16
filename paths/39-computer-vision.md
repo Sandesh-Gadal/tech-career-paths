@@ -44,6 +44,13 @@
 
 **Build:** An optimised vision model running in real time on an edge device.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Custom model training for common tasks (foundation models) |
+| **Growing in value** | Data curation, edge deployment, reliability in the real world |
+| **How to stay ahead** | Learn to adapt vision foundation models (SAM, CLIP, VLMs) |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

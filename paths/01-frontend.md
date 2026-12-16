@@ -54,6 +54,13 @@
 
 **Build:** A component library used by a real app, or a PWA that works offline and scores 95+ on Lighthouse.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Boilerplate components, CSS from designs, simple pages and unit tests |
+| **Growing in value** | Design judgment, accessibility, performance tuning, complex state and UX polish |
+| **How to stay ahead** | Use AI for scaffolding, then own architecture, a11y and Core Web Vitals |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

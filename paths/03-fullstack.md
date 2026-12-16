@@ -50,6 +50,13 @@
 
 **Build:** A real-time collaborative product with multi-tenancy, used by real users, that you operate yourself.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Wiring UI to APIs, auth setup, deployments from templates |
+| **Growing in value** | Product sense, choosing what to build, end-to-end ownership |
+| **How to stay ahead** | Ship faster with AI agents and spend the saved time on product and quality |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -46,6 +46,13 @@
 
 **Build:** An integration platform connecting several systems with monitoring, reconciliation and governance.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Mapping fields, writing connectors and API clients |
+| **Growing in value** | API design, reliability, governance, designing APIs for AI agents |
+| **How to stay ahead** | Learn MCP and how agents consume APIs |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

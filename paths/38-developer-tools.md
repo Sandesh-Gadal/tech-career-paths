@@ -40,6 +40,13 @@
 
 **Build:** A build or CI improvement that measurably cuts developer wait time across a team.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Lint rules, CLI boilerplate, codemods |
+| **Growing in value** | Developer experience, AI-native tools, agent integrations |
+| **How to stay ahead** | Build tools and MCP servers that AI agents use |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

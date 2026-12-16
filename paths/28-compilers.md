@@ -44,6 +44,13 @@
 
 **Build:** Contribute to LLVM, a major language runtime, or build an optimising compiler.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Parser and boilerplate generation |
+| **Growing in value** | Optimisation, type systems, ML compilers |
+| **How to stay ahead** | ML compilers (MLIR, GPU kernels) are a fast-growing niche |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -59,6 +59,13 @@
 
 **Build:** A production agent that completes real multi-step tasks through MCP tools, with sandboxing, injection defences, tracing, cost limits and an agent eval suite.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Prompt drafts, glue code, simple RAG setups |
+| **Growing in value** | Evals, agent design, security, cost and latency engineering |
+| **How to stay ahead** | Be the person who measures quality; evals are the core skill of this role |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

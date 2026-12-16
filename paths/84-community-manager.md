@@ -39,6 +39,13 @@
 
 **Build:** A self-sustaining community with leaders and measurable business value.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Moderation, FAQs, summaries |
+| **Growing in value** | Relationships, trust, events |
+| **How to stay ahead** | Human connection is the product; AI handles the admin |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

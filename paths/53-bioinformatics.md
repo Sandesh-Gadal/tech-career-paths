@@ -40,6 +40,13 @@
 
 **Build:** A published or open-source analysis pipeline used by other researchers.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Pipeline scripts, standard analyses |
+| **Growing in value** | Biological interpretation, study design |
+| **How to stay ahead** | Protein and genomic AI models are transforming the field |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

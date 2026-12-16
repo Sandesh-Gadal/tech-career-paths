@@ -43,6 +43,13 @@
 
 **Build:** A novel eval or safety technique, published openly or adopted by a lab.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Running standard benchmarks |
+| **Growing in value** | Designing new evals, red teaming, alignment research |
+| **How to stay ahead** | Demand is growing fast as AI becomes more capable |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

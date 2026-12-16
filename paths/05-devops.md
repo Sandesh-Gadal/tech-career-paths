@@ -51,6 +51,13 @@
 
 **Build:** A GitOps multi-environment platform with signed images, policy enforcement and automated rollback.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Writing YAML pipelines, Dockerfiles and Terraform from prompts |
+| **Growing in value** | Designing safe delivery systems, debugging production, security |
+| **How to stay ahead** | Treat AI output as untrusted infra code: review, test and policy-check it |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

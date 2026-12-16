@@ -45,6 +45,13 @@
 
 **Build:** A real robot doing autonomous pick-and-place or navigation reliably.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Control code templates, simulation setup |
+| **Growing in value** | Real-world robustness, safety, robot learning |
+| **How to stay ahead** | Robot foundation models are rising: learn imitation and RL methods |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -43,6 +43,13 @@
 
 **Build:** A VPAT and remediation roadmap for a real product, with CI checks preventing regressions.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Automated audits and alt-text drafts |
+| **Growing in value** | Manual testing with assistive tech, inclusive design judgment |
+| **How to stay ahead** | AI catches about a third of issues; human testing is the rest |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

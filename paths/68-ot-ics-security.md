@@ -39,6 +39,13 @@
 
 **Build:** An IEC 62443-aligned security programme for an industrial site.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Asset discovery, anomaly detection |
+| **Growing in value** | Safety-critical judgment, engineering partnership |
+| **How to stay ahead** | Human expertise stays essential where safety is at stake |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

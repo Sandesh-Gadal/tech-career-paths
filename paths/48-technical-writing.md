@@ -43,6 +43,13 @@
 
 **Build:** A docs programme with metrics showing users succeed faster.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | First drafts, reference docs from code |
+| **Growing in value** | Information architecture, accuracy, docs for AI agents |
+| **How to stay ahead** | Write docs that both humans and AI agents can use (llms.txt, MCP) |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

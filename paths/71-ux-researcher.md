@@ -42,6 +42,13 @@
 
 **Build:** A research programme whose insights measurably shape product strategy.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Transcription, synthesis drafts, survey analysis |
+| **Growing in value** | Asking the right questions, interpretation |
+| **How to stay ahead** | Use AI synthesis but verify against raw data |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

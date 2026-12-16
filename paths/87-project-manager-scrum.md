@@ -42,6 +42,13 @@
 
 **Build:** Lead a large cross-team program to delivery. Aim for PMP or PSM II.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Status reports, notes, scheduling |
+| **Growing in value** | Facilitation, risk judgment, people |
+| **How to stay ahead** | AI takes the admin: focus on unblocking people |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

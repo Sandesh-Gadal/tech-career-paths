@@ -44,6 +44,13 @@
 
 **Build:** Lead an end-to-end implementation, and earn an architect-level certification.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Flows, formulas and Apex/ABAP drafts |
+| **Growing in value** | Process design, integration, governance |
+| **How to stay ahead** | Platforms are adding AI agents: learn Agentforce, Copilot Studio, Now Assist |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

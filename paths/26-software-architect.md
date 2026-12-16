@@ -46,6 +46,13 @@
 
 **Build:** Lead a real architecture migration (e.g. monolith decomposition) through to completion.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Diagrams, ADR drafts, option comparisons |
+| **Growing in value** | Judgment, trade-offs, organisational influence |
+| **How to stay ahead** | Use AI to explore options quickly; your value is choosing and aligning people |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

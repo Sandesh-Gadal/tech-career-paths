@@ -46,6 +46,13 @@
 
 **Build:** An SEO strategy that grows organic revenue for a business, including AI-search visibility.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Keyword research, meta tags, content briefs |
+| **Growing in value** | Strategy, technical SEO, AI-search visibility (GEO) |
+| **How to stay ahead** | Optimise for AI answers (ChatGPT, Perplexity, AI Overviews), not just links |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -53,6 +53,13 @@
 
 **Build:** A production-quality app on both stores with offline sync, CI releases and crash-free rate above 99.5%.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Screen layouts, API clients, boilerplate across platforms |
+| **Growing in value** | Performance on real devices, offline sync, store releases, native integrations |
+| **How to stay ahead** | Master profiling and platform depth that AI gets wrong |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

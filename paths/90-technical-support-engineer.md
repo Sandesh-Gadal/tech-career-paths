@@ -41,6 +41,13 @@
 
 **Build:** A support improvement (tooling, docs or AI assistant) that measurably reduces tickets.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Tier-1 answers, ticket routing, KB drafts |
+| **Growing in value** | Complex debugging, customer trust, product feedback |
+| **How to stay ahead** | Build and tune the AI support tools themselves |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

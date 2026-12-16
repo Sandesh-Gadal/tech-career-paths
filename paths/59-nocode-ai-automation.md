@@ -40,6 +40,13 @@
 
 **Build:** Automations for a client that save measurable hours each week.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Simple automations (AI can build them from a prompt) |
+| **Growing in value** | Process design, reliability, client trust |
+| **How to stay ahead** | Sell outcomes (hours saved), not automations |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

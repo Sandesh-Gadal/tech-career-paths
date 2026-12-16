@@ -47,6 +47,13 @@
 
 **Build:** A CVE, a high-severity bug bounty finding, or a full red-team engagement report.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Recon, scanning, known-exploit testing, report writing |
+| **Growing in value** | Creative attack chains, logic flaws, testing AI applications |
+| **How to stay ahead** | Use AI to speed up recon; spend your time on what scanners miss |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

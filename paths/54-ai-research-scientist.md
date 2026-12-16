@@ -43,6 +43,13 @@
 
 **Build:** A first-author paper at a top venue (NeurIPS, ICML, ICLR) or a result shipped in a production model.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Experiment code, literature summaries |
+| **Growing in value** | Research taste, novel ideas, rigour |
+| **How to stay ahead** | AI research assistants speed you up; ideas stay yours |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

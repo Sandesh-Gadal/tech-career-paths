@@ -44,6 +44,13 @@
 
 **Build:** A CI/CD pipeline that validates and deploys network changes from a source of truth.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Config generation, troubleshooting suggestions |
+| **Growing in value** | Network design, automation pipelines, security |
+| **How to stay ahead** | Network automation plus AI ops is the growth path |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

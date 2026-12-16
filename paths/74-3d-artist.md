@@ -42,6 +42,13 @@
 
 **Build:** A portfolio-quality scene in your speciality that matches studio standards.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Base meshes, textures from prompts, 3D scans |
+| **Growing in value** | Art direction, optimisation, polish |
+| **How to stay ahead** | Learn to clean up and direct AI-generated 3D assets |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

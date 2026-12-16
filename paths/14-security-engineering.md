@@ -49,6 +49,13 @@
 
 **Build:** A secure-by-default platform blueprint, or valid bug bounty findings on real programs.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Scanning, first-pass code review, report drafting |
+| **Growing in value** | Threat modelling, judging real risk, securing AI systems |
+| **How to stay ahead** | Learn AI security (prompt injection, agent permissions) early |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

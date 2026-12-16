@@ -42,6 +42,13 @@
 
 **Build:** An ADAS feature (e.g. lane keeping) in simulation (CARLA) with a safety case.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Code generation from models, test drafts |
+| **Growing in value** | Safety cases, ADAS, software-defined vehicles |
+| **How to stay ahead** | Functional safety expertise stays human-critical |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

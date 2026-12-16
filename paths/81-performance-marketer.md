@@ -45,6 +45,13 @@
 
 **Build:** A multi-channel paid strategy with incrementality-proven ROI.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Bidding, targeting, ad creative variations |
+| **Growing in value** | Creative strategy, measurement, business economics |
+| **How to stay ahead** | Platforms automate buying; win with creative and measurement |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

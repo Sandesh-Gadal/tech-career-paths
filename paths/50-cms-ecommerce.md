@@ -43,6 +43,13 @@
 
 **Build:** A headless storefront with a headless CMS, or a published Shopify app/WordPress plugin.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Theme code, product descriptions, page builds |
+| **Growing in value** | Conversion, performance, custom integrations |
+| **How to stay ahead** | Use AI site builders, sell expertise in results |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

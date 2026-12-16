@@ -43,6 +43,13 @@
 
 **Build:** A creator business with multiple income streams.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Editing, thumbnails, scripts, repurposing |
+| **Growing in value** | Personality, trust, ideas |
+| **How to stay ahead** | Your face, voice and point of view are the moat |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

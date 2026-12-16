@@ -41,6 +41,13 @@
 
 **Build:** A post-quantum migration plan and implementation, or an audited cryptographic library.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Using standard libraries correctly (AI helps) |
+| **Growing in value** | Protocol design, post-quantum migration, auditing |
+| **How to stay ahead** | Post-quantum migration will be a decade-long, in-demand project |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

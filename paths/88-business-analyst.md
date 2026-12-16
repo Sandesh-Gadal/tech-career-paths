@@ -42,6 +42,13 @@
 
 **Build:** A business case and transformation that delivers measured value. Aim for CBAP.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Requirements drafts, process maps, analysis |
+| **Growing in value** | Stakeholder understanding, judgment |
+| **How to stay ahead** | Combine BA skills with AI automation to stand out |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

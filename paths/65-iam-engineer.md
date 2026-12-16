@@ -41,6 +41,13 @@
 
 **Build:** A zero-trust identity architecture with JIT privileged access and identity threat detection.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Access reviews, provisioning rules |
+| **Growing in value** | Identity architecture, agent identity |
+| **How to stay ahead** | AI agents need identities and permissions: a new frontier |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

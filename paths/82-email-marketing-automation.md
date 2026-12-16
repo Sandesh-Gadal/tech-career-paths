@@ -43,6 +43,13 @@
 
 **Build:** An omnichannel lifecycle programme with proven revenue impact.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Email drafts, segmentation, send-time optimisation |
+| **Growing in value** | Lifecycle strategy, data, deliverability |
+| **How to stay ahead** | Use AI personalisation with strong data foundations |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

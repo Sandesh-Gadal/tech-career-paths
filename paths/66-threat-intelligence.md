@@ -40,6 +40,13 @@
 
 **Build:** Run an intelligence programme whose priorities measurably shape the organisation's defences.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Report summarisation, IOC extraction |
+| **Growing in value** | Analysis, attribution, intelligence judgment |
+| **How to stay ahead** | AI floods the field with data; good analysis gets rarer |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

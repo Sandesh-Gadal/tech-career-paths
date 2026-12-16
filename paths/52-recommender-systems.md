@@ -42,6 +42,13 @@
 
 **Build:** A real-time personalised feed with online experiments proving lift.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Standard model implementations |
+| **Growing in value** | Experimentation, business metrics, responsible ranking |
+| **How to stay ahead** | LLM-powered recommendations are the new frontier |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

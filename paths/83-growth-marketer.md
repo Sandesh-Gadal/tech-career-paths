@@ -43,6 +43,13 @@
 
 **Build:** A growth programme that compounds month over month.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Experiment ideas, analysis, landing pages |
+| **Growing in value** | Strategy, judgment, growth loops |
+| **How to stay ahead** | Run more experiments faster with AI; choose better bets |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

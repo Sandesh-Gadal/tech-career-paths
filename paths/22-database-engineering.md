@@ -48,6 +48,13 @@
 
 **Build:** A sharded or distributed database setup with a zero-downtime migration and DR runbook.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Query writing, index suggestions, routine admin |
+| **Growing in value** | Architecture, performance at scale, recovery and data safety |
+| **How to stay ahead** | Use AI tuning advisors; own correctness, backups and migrations |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

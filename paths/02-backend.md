@@ -55,6 +55,13 @@
 
 **Build:** An event-driven system of 2-3 services with a queue, tracing across services and a load test proving it handles 10x traffic.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | CRUD endpoints, ORM models, migrations and API docs |
+| **Growing in value** | System design, data modelling, security and reliability under load |
+| **How to stay ahead** | Let AI write handlers; you design schemas, failure modes and scaling |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

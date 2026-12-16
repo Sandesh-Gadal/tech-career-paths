@@ -45,6 +45,13 @@
 
 **Build:** An industrial monitoring system with edge anomaly detection and secure fleet management.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Device code templates, dashboards, data pipelines |
+| **Growing in value** | Fleet reliability, security, edge AI deployment |
+| **How to stay ahead** | Learn to run small models on devices (TinyML, edge AI) |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

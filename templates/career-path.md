@@ -29,6 +29,13 @@
 
 **Build:** <project>
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | <tasks AI now does> |
+| **Growing in value** | <skills that matter more> |
+| **How to stay ahead** | <one concrete strategy> |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -48,6 +48,13 @@
 
 **Build:** An automated, HA server fleet with CIS hardening, managed entirely with Ansible. Aim for RHCE.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Routine commands, scripts, config files |
+| **Growing in value** | Automation at scale, troubleshooting, security |
+| **How to stay ahead** | Move toward automation (Ansible), cloud and SRE work |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

@@ -44,6 +44,13 @@
 
 **Build:** A multi-currency payments platform with a ledger, routing and full audit trail.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Integration code, reports |
+| **Growing in value** | Correctness, compliance, fraud and risk reasoning |
+| **How to stay ahead** | AI fraud detection and agent payments are emerging areas |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

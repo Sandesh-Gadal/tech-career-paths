@@ -41,6 +41,13 @@
 
 **Build:** A product content system (voice, terms, components) used across a company.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Copy variations, localisation drafts |
+| **Growing in value** | Content systems, voice, AI conversation design |
+| **How to stay ahead** | Write the personalities and prompts for AI features |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

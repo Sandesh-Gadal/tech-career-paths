@@ -44,6 +44,13 @@
 
 **Build:** A polished cross-platform app with native integrations, distributed through an app store.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | UI boilerplate, packaging scripts |
+| **Growing in value** | Native integration, performance, security |
+| **How to stay ahead** | Focus on what users feel: speed, polish and OS integration |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

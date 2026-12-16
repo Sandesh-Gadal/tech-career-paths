@@ -42,6 +42,13 @@
 
 **Build:** A continuous compliance programme covering several frameworks with board-level reporting.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Evidence collection, policy drafting, questionnaires |
+| **Growing in value** | Risk judgment, auditing, AI governance |
+| **How to stay ahead** | AI governance (EU AI Act, ISO 42001) is a growing specialty |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

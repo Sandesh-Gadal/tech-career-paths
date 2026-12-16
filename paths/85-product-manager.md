@@ -44,6 +44,13 @@
 
 **Build:** A product strategy that guides a team for a year and delivers business results.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | PRDs, research synthesis, analysis |
+| **Growing in value** | Judgment, strategy, prioritisation |
+| **How to stay ahead** | Prototype with AI yourself; PMs who build ship faster |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

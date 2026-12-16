@@ -45,6 +45,13 @@
 
 **Build:** A signed, SLSA-compliant build pipeline with verified provenance enforced at deploy time.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Scanner setup, policy drafts |
+| **Growing in value** | Supply-chain security, securing AI-generated code |
+| **How to stay ahead** | AI writes more code than ever: securing that flow is the job |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

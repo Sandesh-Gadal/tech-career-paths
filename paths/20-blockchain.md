@@ -46,6 +46,13 @@
 
 **Build:** An audited DeFi protocol, or competitive audit findings (Code4rena, Sherlock).
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Standard contracts, tests, frontend wiring |
+| **Growing in value** | Security auditing, protocol design, economic reasoning |
+| **How to stay ahead** | Use AI-assisted auditing tools, but never ship unaudited AI-written contracts |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

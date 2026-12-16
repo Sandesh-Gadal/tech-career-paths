@@ -49,6 +49,13 @@
 
 **Build:** A quality strategy for a whole product with a fast, trusted suite and production checks.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Writing test cases and scripts, self-healing locators |
+| **Growing in value** | Test strategy, risk judgment, testing AI features themselves |
+| **How to stay ahead** | Become the expert in evaluating AI behaviour, not just clicking buttons |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

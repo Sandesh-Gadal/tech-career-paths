@@ -50,6 +50,13 @@
 
 **Build:** A causal analysis that answers a real "did X cause Y?" question, with a defensible method.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Routine queries, charts, first-draft analyses and summaries |
+| **Growing in value** | Asking the right question, causal reasoning, experiment design, storytelling |
+| **How to stay ahead** | Pair with AI for speed, but verify every number it produces |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

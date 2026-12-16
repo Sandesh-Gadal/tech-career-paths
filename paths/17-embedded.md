@@ -48,6 +48,13 @@
 
 **Build:** A product-grade device with secure OTA updates and a hardware-in-the-loop test rig.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Register-level boilerplate, driver skeletons, datasheet lookups |
+| **Growing in value** | Hardware debugging, timing, safety and real-world validation |
+| **How to stay ahead** | AI can't hold a scope probe: hardware bring-up skills stay valuable |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

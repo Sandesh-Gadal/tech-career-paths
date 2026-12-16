@@ -42,6 +42,13 @@
 
 **Build:** Lead the technical side of a large deal from discovery to production deployment.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Demo scripts, RFP answers, proposals |
+| **Growing in value** | Trust, discovery, complex solution design |
+| **How to stay ahead** | AI handles paperwork; you win on understanding customers |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

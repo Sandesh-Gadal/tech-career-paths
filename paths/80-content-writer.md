@@ -43,6 +43,13 @@
 
 **Build:** A content programme that produces measurable leads or sales.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | First drafts, SEO articles, variations |
+| **Growing in value** | Original insight, voice, strategy, editing |
+| **How to stay ahead** | Write what AI can't: real experience, opinion and reporting |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

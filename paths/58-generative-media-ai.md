@@ -42,6 +42,13 @@
 
 **Build:** A scalable generative media product with custom fine-tunes, safety filters and content credentials.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Basic image generation |
+| **Growing in value** | Control, consistency, pipelines, safety |
+| **How to stay ahead** | Learn ComfyUI-style workflows and fine-tuning for brand consistency |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

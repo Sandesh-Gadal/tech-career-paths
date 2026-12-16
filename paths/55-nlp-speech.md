@@ -44,6 +44,13 @@
 
 **Build:** A real-time voice agent with sub-second response, or a fine-tuned small model that matches a large one on your task.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Classic NLP pipelines (now often an LLM call) |
+| **Growing in value** | Voice agents, evaluation, low-resource languages |
+| **How to stay ahead** | Specialise in real-time voice and multilingual systems |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

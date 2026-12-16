@@ -44,6 +44,13 @@
 
 **Build:** Run IT for a small organisation, or move into a specialist path.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Password resets, common fixes, ticket triage (AI chatbots) |
+| **Growing in value** | Complex troubleshooting, security, systems knowledge |
+| **How to stay ahead** | Move up to sysadmin, cloud or security; use AI to learn faster |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|

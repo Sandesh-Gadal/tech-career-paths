@@ -44,6 +44,13 @@
 
 **Build:** A real-time renderer with a render graph and hardware ray-traced effects.
 
+## 🤖 How AI is changing this role
+| | |
+|---|---|
+| **Being automated** | Shader snippets, asset creation |
+| **Growing in value** | GPU performance, rendering architecture, neural rendering |
+| **How to stay ahead** | Learn neural rendering and Gaussian splatting alongside classic graphics |
+
 ## 🧰 Key tools
 | Category | Tools |
 |---|---|
