@@ -1,20 +1,19 @@
 # 🧭 Tech Career Paths
 
-**90 career paths** across software development, AI, cybersecurity, design, content, marketing, product and support. Each path lists the concepts to master at three levels.
+**Free roadmaps for 90 tech careers** across software development, AI, cybersecurity, data, design, content, marketing, product and support. Each roadmap lists the concepts to master at beginner, intermediate and advanced level, with a project to build at each stage.
 
-[![Website](https://img.shields.io/badge/🌐_Open_the_interactive_site-4f46e5?style=for-the-badge)](https://sandesh-gadal.github.io/tech-career-paths/)
+[![Website](https://img.shields.io/badge/🌐_Read_on_the_website-18181b?style=for-the-badge)](https://sandesh-gadal.github.io/tech-career-paths/)
 [![Paths](https://img.shields.io/badge/paths-90-0ea5e9?style=for-the-badge)](#-web-and-application-development)
-[![Concepts](https://img.shields.io/badge/concepts-6%2C391-a855f7?style=for-the-badge)](https://sandesh-gadal.github.io/tech-career-paths/)
+[![Concepts](https://img.shields.io/badge/concepts-6%2C000%2B-a855f7?style=for-the-badge)](https://sandesh-gadal.github.io/tech-career-paths/)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-22c55e?style=for-the-badge)](LICENSE)
 
 ### ✨ On the [website](https://sandesh-gadal.github.io/tech-career-paths/)
 | | |
 |---|---|
-| ✅ **Progress tracking** | Tick off every concept and project; progress bars per level and path, saved in your browser |
-| 🌳 **[Skill tree map](https://sandesh-gadal.github.io/tech-career-paths/#/tree)** | Interactive map of how all 90 paths connect. Hover to trace a route ([static version](SKILL-TREE.md)) |
-| 🧭 **[Find your path quiz](https://sandesh-gadal.github.io/tech-career-paths/#/quiz)** | Eight questions that recommend your best-fit paths, with reasons |
-| 🔍 **Search** | Search all paths and 6,000+ concepts at once |
-| 📊 **[Progress dashboard](https://sandesh-gadal.github.io/tech-career-paths/#/progress)** | Progress by area, plus export and import to move between devices |
+| 📄 **[A page for every roadmap](https://sandesh-gadal.github.io/tech-career-paths/)** | Clean, fast pages for all 90 roles, e.g. [Frontend Developer](https://sandesh-gadal.github.io/tech-career-paths/roadmaps/frontend-developer/) or [AI Engineer](https://sandesh-gadal.github.io/tech-career-paths/roadmaps/ai-engineer-llms-and-agents/) |
+| 🌳 **[Skill tree map](https://sandesh-gadal.github.io/tech-career-paths/skill-tree/)** | Interactive map of how all 90 paths connect. Hover to trace a route ([static version](SKILL-TREE.md)) |
+| 🧭 **[Career quiz](https://sandesh-gadal.github.io/tech-career-paths/quiz/)** | Eight questions that recommend your best-fit roles, with reasons |
+| 🔍 **Search** | Search all roadmaps and 6,000+ concepts at once |
 | 🌓 **Dark mode, mobile-friendly, printable** | |
 
 | Level | Means | You can... |

@@ -19,3 +19,5 @@ jobs:
         run: |
           python3 scripts/build_skill_tree.py
           git diff --exit-code SKILL-TREE.md || (echo "::error::SKILL-TREE.md is out of date. Run: python3 scripts/build_skill_tree.py" && exit 1)
+      - name: Check the website builds
+        run: python3 scripts/build_site.py

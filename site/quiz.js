@@ -63,8 +63,9 @@ const QUESTIONS = [
   ] },
 ];
 
-export function renderQuiz(root, { meta, groups, esc }) {
-  const paths = groups.flatMap((g) => g.paths);
+export function renderQuiz(root, { paths: all, esc }) {
+  const paths = all.filter((p) => p.num !== "00");
+  const byId = new Map(all.map((p) => [p.id, p]));
   const LETTERS = "ABCDEFGHI";
   let answers = [], step = -1;
   const saved = JSON.parse(localStorage.getItem("tcp:quiz") || "null");
@@ -88,7 +89,7 @@ export function renderQuiz(root, { meta, groups, esc }) {
   function draw() {
     if (step === -1) {
       root.innerHTML = `
-        <header class="page-head"><h1>Find your path</h1>
+        <header class="page-head"><h1>Which tech career is right for you?</h1>
         <p>Eight short questions about what you enjoy and what you want from your career. You'll get your best-matching paths out of ${paths.length}, with the reasons for each.</p></header>
         <button class="btn primary" type="button" data-start>Start</button>`;
       return;
@@ -115,12 +116,12 @@ export function renderQuiz(root, { meta, groups, esc }) {
       <ol class="results">${top.map(({ p, why }, i) => `<li class="result">
         <span class="rank">${String(i + 1).padStart(2, "0")}</span>
         <div><h3>${esc(p.name)}</h3><p>${esc(p.focus)}</p><p class="why">Because you chose ${[...new Set(why)].slice(0, 3).map((x) => `“${esc(x)}”`).join(", ")}</p></div>
-        <a class="btn sm" href="#/path/${p.slug}">Open</a>
+        <a class="btn sm" href="${p.href}">Open</a>
       </li>`).join("")}</ol>
       <h2 class="subhead">Also worth exploring</h2>
-      <div class="more">${more.map(({ p }) => `<a href="#/path/${p.slug}">${esc(p.name)}</a>`).join("")}</div>
-      <p class="muted" style="margin-top:32px;font-size:14px">New to tech? Start with ${starts.map((s) => `<a class="link" href="#/path/${s}">${esc(meta.get(s).name)}</a>`).join(" and ")}.</p>
-      <div class="data-actions" style="margin-top:20px"><button class="btn sm" type="button" data-restart>Retake quiz</button><a class="btn sm ghost" href="#/tree">View skill tree</a></div>`;
+      <div class="more">${more.map(({ p }) => `<a href="${p.href}">${esc(p.name)}</a>`).join("")}</div>
+      <p class="muted" style="margin-top:32px;font-size:14px">New to tech? Start with ${starts.map((s) => `<a class="link" href="${byId.get(s).href}">${esc(byId.get(s).name)}</a>`).join(" and ")}.</p>
+      <div class="data-actions" style="margin-top:20px"><button class="btn sm" type="button" data-restart>Retake quiz</button><a class="btn sm ghost" href="../skill-tree/">View skill tree</a></div>`;
   }
 
   const answer = (i) => { answers[step] = i; step++; draw(); };

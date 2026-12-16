@@ -53,7 +53,7 @@ function layout(nodes, edges) {
   return { links, byId };
 }
 
-export function renderTree(container, { nodes, edges, pctOf, describe }) {
+export function renderTree(container, { nodes, edges, describe }) {
   const { links, byId } = layout(nodes.map((n) => ({ ...n })), edges);
   const all = [...byId.values()];
   const pad = 70;
@@ -79,11 +79,8 @@ export function renderTree(container, { nodes, edges, pctOf, describe }) {
   });
 
   const nodeEls = all.map((n) => {
-    const r = n.fixed ? 18 : 13, pct = pctOf(n.id);
-    const g = el("g", { class: "node", transform: `translate(${n.x},${n.y})`, tabindex: "0", role: "button", "aria-label": `${n.name}, ${pct}% complete` });
-    const circ = 2 * Math.PI * (r + 3.5);
-    if (pct) g.appendChild(el("circle", { r: r + 3.5, fill: "none", style: "stroke:var(--text)", "stroke-width": "2", "stroke-linecap": "round",
-      "stroke-dasharray": `${(circ * pct) / 100} ${circ}`, transform: "rotate(-90)" }));
+    const r = n.fixed ? 18 : 13;
+    const g = el("g", { class: "node", transform: `translate(${n.x},${n.y})`, tabindex: "0", role: "button", "aria-label": n.name });
     g.appendChild(el("circle", { r, fill: n.color, class: "base" }));
     const num = el("text", { "text-anchor": "middle", dy: "3.2", class: "num" });
     num.textContent = n.num; g.appendChild(num);
@@ -174,4 +171,11 @@ export function renderTree(container, { nodes, edges, pctOf, describe }) {
     nodeEls.forEach((g) => (g.style.display = hidden.has(g._n.group) ? "none" : ""));
     edgeEls.forEach((p) => (p.style.display = hidden.has(p._l.s.group) || hidden.has(p._l.t.group) ? "none" : ""));
   }));
+
+  function focusNode(id) {
+    const n = byId.get(id); if (!n) return;
+    const k = Math.max(view.k, 1);
+    view = { k, x: container.clientWidth / 2 - n.x * k, y: container.clientHeight / 2 - n.y * k }; apply(); select(id);
+  }
+  return { select, focusNode };
 }

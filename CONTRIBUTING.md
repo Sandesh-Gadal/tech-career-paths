@@ -17,14 +17,13 @@ Copy [`templates/career-path.md`](templates/career-path.md). Every path has, in 
 5. `## 🧰 Key tools`
 6. `## ✅ You've mastered it when` with `- [ ]` items
 
-The website reads these files directly, so keeping this structure is what makes the checkboxes and progress tracking work.
+The website is built from these files, so keeping this structure is what makes each roadmap page render correctly.
 
 ## Writing guidelines
 - **Be specific.** Name real concepts, separated by commas: `Flexbox, CSS Grid, container queries`, not `learn layout`.
 - **Levels mean:** Beginner = job-ready junior, Intermediate = independent mid-level, Advanced = senior or lead.
 - **Prefer categories over single vendors** when several tools are common.
-- **Avoid commas inside a single concept** unless they're in parentheses, because each comma-separated item becomes its own checkbox on the site.
-- Editing a concept's wording resets that one checkbox for people who ticked it, so only reword when it really helps.
+- **Avoid commas inside a single concept** unless they're in parentheses, because each comma-separated item is shown as its own tag on the site.
 
 ## Before you open a pull request
 ```bash
@@ -35,10 +34,10 @@ Both also run automatically on every pull request.
 
 ## Running the website locally
 ```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
+python3 scripts/build_site.py            # builds every page into _site/
+python3 -m http.server -d _site 8000     # then open http://localhost:8000
 ```
-There's no build step: `index.html` loads `site/app.js`, which reads `README.md` and `paths/*.md` in the browser.
+`scripts/build_site.py` turns `README.md` and `paths/*.md` into a static page per roadmap, plus the home page, skill tree, quiz and sitemap. It needs only Python. You don't need to commit `_site/`: GitHub Actions rebuilds and deploys the site on every push to `main`. Styles and scripts live in `site/`.
 
 ## License
 By contributing, you agree your contributions are licensed under [CC BY 4.0](LICENSE).
