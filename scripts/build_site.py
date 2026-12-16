@@ -12,7 +12,7 @@ import json
 import re
 import shutil
 import subprocess
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -538,6 +538,15 @@ class Site:
             lines.append("")
         return "\n".join(lines)
 
+    def security_txt(self):
+        # RFC 9116. Expires is renewed on every deploy, so it never lapses while the site is maintained.
+        expires = (datetime.now(timezone.utc) + timedelta(days=365)).strftime("%Y-%m-%dT00:00:00Z")
+        return (f"Contact: {REPO}/security/advisories/new\n"
+                f"Expires: {expires}\n"
+                f"Policy: {REPO}/blob/main/SECURITY.md\n"
+                f"Canonical: {SITE_URL}.well-known/security.txt\n"
+                "Preferred-Languages: en\n")
+
     def build(self):
         if OUT.exists():
             shutil.rmtree(OUT)
@@ -555,6 +564,9 @@ class Site:
         write("assets/search-index.json", self.search_index())
         write("sitemap.xml", self.sitemap())
         write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
+        write(".well-known/security.txt", self.security_txt())
+        # Files that must sit at the site root as-is (search engine verification files etc.).
+        shutil.copytree(ASSETS / "root", OUT, dirs_exist_ok=True)
         write("llms.txt", self.llms())
         write(".nojekyll", "")
         print(f"✓ Built {len(self.paths)} roadmap pages + home, skill tree, quiz, 404 and sitemap into {OUT.relative_to(ROOT)}/")
