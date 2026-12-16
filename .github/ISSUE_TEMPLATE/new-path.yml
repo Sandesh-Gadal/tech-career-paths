@@ -1,0 +1,41 @@
+name: Suggest a new career path
+description: Propose a career path that isn't in the library yet
+labels: ["new path"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Career path name
+      placeholder: e.g. Site Reliability Engineer
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which area does it belong to?
+      options:
+        - Web and application development
+        - AI and machine learning
+        - Data
+        - Cybersecurity
+        - Infrastructure and operations
+        - Low-level and systems
+        - Games, graphics and media engineering
+        - Industry and domain-specific
+        - Design and creative
+        - Marketing, content and community
+        - Product, project and business
+        - Quality, documentation and leadership
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does this role do, and how is it different from existing paths?
+    validations:
+      required: true
+  - type: textarea
+    id: concepts
+    attributes:
+      label: Key concepts (optional)
+      description: Any concepts you'd put at Beginner, Intermediate or Advanced level.

@@ -1,0 +1,30 @@
+name: Improve an existing path
+description: Report something missing, outdated or wrong in a path
+labels: ["improvement"]
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Which path?
+      placeholder: e.g. 12 · AI Engineer
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change?
+      options:
+        - Missing concept or topic
+        - Outdated tool or concept
+        - Concept at the wrong level
+        - Mistake or unclear wording
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should change, and why? Links to sources help.
+    validations:
+      required: true

@@ -2,6 +2,21 @@
 
 **90 career paths** across software development, AI, cybersecurity, design, content, marketing, product and support. Each path lists the concepts to master at three levels.
 
+[![Website](https://img.shields.io/badge/🌐_Open_the_interactive_site-4f46e5?style=for-the-badge)](https://sandesh-gadal.github.io/tech-career-paths/)
+[![Paths](https://img.shields.io/badge/paths-90-0ea5e9?style=for-the-badge)](#-web-and-application-development)
+[![Concepts](https://img.shields.io/badge/concepts-6%2C391-a855f7?style=for-the-badge)](https://sandesh-gadal.github.io/tech-career-paths/)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-22c55e?style=for-the-badge)](LICENSE)
+
+### ✨ On the [website](https://sandesh-gadal.github.io/tech-career-paths/)
+| | |
+|---|---|
+| ✅ **Progress tracking** | Tick off every concept and project; progress bars per level and path, saved in your browser |
+| 🌳 **[Skill tree map](https://sandesh-gadal.github.io/tech-career-paths/#/tree)** | Interactive map of how all 90 paths connect. Hover to trace a route ([static version](SKILL-TREE.md)) |
+| 🧭 **[Find your path quiz](https://sandesh-gadal.github.io/tech-career-paths/#/quiz)** | Eight questions that recommend your best-fit paths, with reasons |
+| 🔍 **Search** | Search all paths and 6,000+ concepts at once |
+| 📊 **[Progress dashboard](https://sandesh-gadal.github.io/tech-career-paths/#/progress)** | Progress by area, plus export and import to move between devices |
+| 🌓 **Dark mode, mobile-friendly, printable** | |
+
 | Level | Means | You can... |
 |---|---|---|
 | 🟢 **Beginner** | Job-ready junior | Do real work with guidance |
@@ -14,7 +29,7 @@
 | Write code (engineering, data, AI, security) | [00 · Foundations](paths/00-foundations.md) |
 | Design, create content, market, manage products or support users | [00 · Digital Foundations](paths/00-digital-foundations.md) |
 
-Every path file contains: a role summary, what it builds on, job titles, related paths, a **Topic / What to master** table for each level, a project to **Build** at each level, a key tools table and a mastery checklist.
+Every path file contains: a role summary, what it builds on, job titles, related paths, a **Topic / What to master** table for each level, a project to **Build** at each level, **how AI is changing the role**, a key tools table and a mastery checklist.
 
 ---
 
@@ -155,6 +170,11 @@ Every path file contains: a role summary, what it builds on, job titles, related
 | 48 | [Technical Writer / Docs Engineer](paths/48-technical-writing.md) | Docs as code, API docs | Foundations |
 | 26 | [Software Architect](paths/26-software-architect.md) | System design, trade-offs | Senior experience |
 | 35 | [Tech Lead / Engineering Manager](paths/35-engineering-leadership.md) | Leading people and delivery | Senior experience |
+
+---
+
+## 🤝 Contributing
+Spotted something missing or outdated? Want a new path? See [CONTRIBUTING.md](CONTRIBUTING.md), or [open an issue](https://github.com/Sandesh-Gadal/tech-career-paths/issues/new/choose). Every path is plain Markdown, so you can edit it right on GitHub.
 
 ---
 

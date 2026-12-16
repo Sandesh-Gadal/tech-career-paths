@@ -1,0 +1,21 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every path follows the template and all links work
+        run: python3 scripts/validate.py
+      - name: Check the skill tree is up to date
+        run: |
+          python3 scripts/build_skill_tree.py
+          git diff --exit-code SKILL-TREE.md || (echo "::error::SKILL-TREE.md is out of date. Run: python3 scripts/build_skill_tree.py" && exit 1)
